@@ -1,25 +1,83 @@
-.en-trad {
-    font-style: oblique;
-    font-size: small;
+/* Cartes de genres : titres, caractéristiques et exemples distincts. */
+.md-typeset .grid.cards.cards-genre {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 0.6rem;
+    margin: 0;
 }
 
-p:has(> .en-trad) {
-    margin-top:0px !important;
-    margin-block-start: 0px;
+.md-typeset .cards-genre > ul > li {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin: 0;
+    padding: 0.8rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.8rem;
+    background: var(--md-default-bg-color);
+    box-shadow: 0 0.2rem 0.8rem var(--md-shadow-z1-color);
 }
 
-p:has(> .genre-title) {
-    margin-block-end: 0px;
-    margin-bottom: 0px !important;
+.md-typeset .cards-genre > ul > li > p:first-child {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
 }
 
-.cards-genre > ul > li > hr {
-    margin-top: 0.25em !important;
-    margin-bottom: 0.25em !important;
+.cards-genre .genre-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.3;
 }
 
-.abbrv-genre{
-    font-weight: bold;
-    font-variant: small-caps;
-    margin-right: 30px;
+.cards-genre .abbrv-genre {
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    background: var(--md-primary-fg-color);
+    color: var(--md-primary-bg-color);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.md-typeset .cards-genre > ul > li > p:nth-child(2) {
+    margin: 0.2rem 0 0;
+    color: var(--md-default-fg-color--light);
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.md-typeset .cards-genre > ul > li > hr {
+    width: 100%;
+    margin: 0.5rem 0;
+    border-color: var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .cards-genre > ul > li > ul {
+    margin: 0 0 0 1.1rem;
+    line-height: 1.4;
+}
+
+.md-typeset .cards-genre > ul > li > ul > li {
+    margin: 0.15rem 0;
+}
+
+.md-typeset .cards-genre > ul > li > hr:last-of-type {
+    margin-top: auto;
+}
+
+.md-typeset .cards-genre > ul > li > p:last-child {
+    margin: 0;
+    color: var(--md-default-fg-color--light);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.md-typeset .cards-genre > ul > li > p:last-child > strong {
+    color: var(--md-default-fg-color);
+    font-size: 0.7rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
 }

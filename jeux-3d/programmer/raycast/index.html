@@ -15,6 +15,10 @@
         <link rel="canonical" href="https://github.com/Cours-Alexandre-Ouellet/jeux-3d/programmer/raycast/">
       
       
+        <link rel="prev" href="../collisions/">
+      
+      
+        <link rel="next" href="../coroutines/">
       
       
         
@@ -58,9 +62,13 @@
     
       <link rel="stylesheet" href="../../assets/stylesheets/course-header.css">
     
+      <link rel="stylesheet" href="../../assets/stylesheets/centered-tables.css">
+    
       <link rel="stylesheet" href="../../assets/stylesheets/hint.min.css">
     
       <link rel="stylesheet" href="../../assets/stylesheets/override.css">
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/admonition.css">
     
       <link rel="stylesheet" href="../../assets/stylesheets/card-genre.css">
     
@@ -285,29 +293,7 @@
   
   
   
-  
     
-      
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-    
-      
-  
-  
   
   
     
@@ -319,11 +305,37 @@
       
         
       
+        
+      
+        
+      
+        
+      
     
     
     
     
-      <li class="md-tabs__item">
+      
+  
+  
+  
+    
+  
+  
+    
+      
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
         <a href="../installer-unity/" class="md-tabs__link">
           
   
@@ -356,25 +368,17 @@
       
         
       
-        
+    
+    
+    
+    
       
-        
+  
+  
+  
+  
+    
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -392,6 +396,9 @@
 
         </a>
       </li>
+    
+  
+
     
   
 
@@ -995,8 +1002,10 @@
       
   
   
+    
   
   
+  
     
     
       
@@ -1016,21 +1025,22 @@
     
     
       
+        
+        
+      
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
         
           
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
             
   
   
@@ -1048,7 +1058,7 @@
           </label>
         
         
-          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
             <label class="md-nav__title" for="__nav_4">
               <span class="md-nav__icon md-icon"></span>
               
@@ -1079,10 +1089,13 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
@@ -1091,7 +1104,7 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_1" >
         
           
-          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="">
             
   
   
@@ -1213,8 +1226,10 @@
                   
   
   
+    
   
   
+  
     
     
       
@@ -1226,25 +1241,28 @@
       
         
       
-    
-    
-    
-      
-      
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    
       
-        
+      
         
           
+          
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_2" >
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" checked>
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="">
             
   
   
@@ -1262,7 +1280,7 @@
           </label>
         
         
-          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="true">
             <label class="md-nav__title" for="__nav_4_2">
               <span class="md-nav__icon md-icon"></span>
               
@@ -1321,6 +1339,159 @@
   
 
       </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Raycast
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Raycast
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#le-raycast" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le raycast
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le raycast">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#travailler-avec-les-collisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Travailler avec les collisions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#filtrer-les-objets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Filtrer les objets
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#frapper-tous-les-objets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Frapper tous les objets
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#raycast-de-la-souris" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Raycast de la souris
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-box-cast-le-capsule-cast-et-le-sphere-cast" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le <em>box cast</em>, le <em>capsule cast</em> et le <em>sphere cast</em>
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-raycast-dans-linterface-utilisateur" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le raycast dans l'interface utilisateur
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -1414,10 +1585,13 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
@@ -1426,7 +1600,7 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3" >
         
           
-          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="">
             
   
   
@@ -1619,10 +1793,13 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
@@ -1631,7 +1808,7 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4" >
         
           
-          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="">
             
   
   
@@ -1770,10 +1947,13 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
@@ -1782,7 +1962,7 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_5" >
         
           
-          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="">
             
   
   
@@ -1917,10 +2097,13 @@
       
       
         
+          
+          
+        
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
@@ -1929,7 +2112,7 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_6" >
         
           
-          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="">
             
   
   
@@ -2020,30 +2203,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -2086,6 +2245,65 @@
               
   
   Démo - ABC
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Structure du projet
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Structure du projet
 
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
@@ -2143,6 +2361,76 @@
   
 
                 
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Positionnement et tir des tours
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Positionnement et tir des tours
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
                   
@@ -2225,6 +2513,76 @@
 
                 
               
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Gestion des ennemis
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Gestion des ennemis
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
                 
                   
   
@@ -2306,6 +2664,76 @@
 
                 
               
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Gestion des tours
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Gestion des tours
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
                 
                   
   
@@ -2386,6 +2814,82 @@
   
 
                 
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Effets visuels, sonores et finitions
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Effets visuels, sonores et finitions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
                   
@@ -2556,6 +3060,15 @@
     </li>
   
 
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
     
       
       
@@ -2601,18 +3114,478 @@
   
 
 
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  
+  <span class="md-ellipsis">
+    Accueil
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-path__item">
+        <a href="../installer-unity/" class="md-path__link">
+          
+  
+  <span class="md-ellipsis">
+    Concepts avec Unity
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-path__item">
+        <a href="../input-system/" class="md-path__link">
+          
+  
+  <span class="md-ellipsis">
+    Contrôler la simulation
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
               
               <article class="md-content__inner md-typeset">
                 <a id="__skip" tabindex="-1"></a>
                 
 
 
+    <div class="course-page-header">
+<h1 class="course-title">Raycast</h1>
+
+
+
+
+
+
+<details class="info course-info">
+<summary>Information sur la page</summary>
+
+<div class="course-header">
+
+  <div class="course-header-left">
+    <strong>📚 Contenus</strong>
+
+    <ul>
+      
+      <li>
+        
+          4.6 Utilisation des composantes modulaires pour la physique
+        
+      </li>
+      
+    </ul>
+  </div>
+
+  <div class="course-header-right">
+
+    <div>
+      ⏱️ <strong>Temps de lecture :</strong> 20 minutes
+    </div>
+
+    <div class="course-header-actions">
+      
+      <div class="ai-indicator">
+        <img
+          src="../../assets/images/ia/IA_NIA.png"
+          alt="Niveau d'utilisation de l'intelligence artificielle"
+        >
+      </div>
+      
+
+      <a
+        class="report-link"
+        href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=JvVsnYGt-EanOqUHqvBs2oXbBpSMLaBPo07mc7psbeJURjRHWkJVUEc4VlgxVThORkZQTk5KSTBLQS4u"
+        target="_blank"
+        rel="noopener noreferrer">
+        🐞 Signaler une erreur
+      </a>
+    </div>
+
+  </div>
+
+</div>
+</details>
+
+
+
+
+
+</div>
+
+
+
+<div class="course-summary">
+  <strong>Résumé</strong>
+  <p>Présentation du système de <em>raycast</em> et de <em>boxcast</em> dans Unity.</p>
+</div>
+<hr/>
+
 
 
                   
 
 
-<h1 id="raycast">Raycast<a class="headerlink" href="#raycast" title="Permanent link">&para;</a></h1>
+  <h1>Raycast</h1>
+
+<p>Le raycast est une technique qui projette un rayon dans le jeu afin de savoir s’il touche un ou plusieurs objets. On peut l'utiliser pour regarder devant, pointer un objet (par exemple pour tirer) ou en combinaison avec la souris. Les objets détectables par <em>raycast</em> doivent posséder un composant <em>collider</em>.</p>
+<h2 id="le-raycast">Le raycast<a class="headerlink" href="#le-raycast" title="Permanent link">&para;</a></h2>
+<p>Pour envoyer un rayon, il faut utiliser la méthode statique <code>Raycast</code> de la classe <code>Physics</code>. Cette méthode possède plusieurs surcharges. Elle retourne un booléen qui est <code>true</code> si un objet a été frappé, <code>false</code> sinon. Voici les paramètres de la méthode statique <code>Raycast</code>.</p>
+<div class="center-table raycast-parameters-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Paramètre</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">origin</td>
+<td style="text-align: left;"><code>Vector3</code></td>
+<td style="text-align: left;">Point duquel initie le rayon.</td>
+</tr>
+<tr>
+<td style="text-align: left;">direction</td>
+<td style="text-align: left;"><code>Vector3</code></td>
+<td style="text-align: left;">Vecteur dont les coordonnées donnent la direction du rayon.</td>
+</tr>
+<tr>
+<td style="text-align: left;">hitInfo (<code class="language-c# highlight"><span class="k">out</span></code>)</td>
+<td style="text-align: left;"><code>RaycastHit</code></td>
+<td style="text-align: left;">Structure qui contient les données sur le <em>collider</em> qui a été frappé par le rayon.</td>
+</tr>
+<tr>
+<td style="text-align: left;">maxDistance</td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;">Distance maximale parcourue par le rayon</td>
+</tr>
+<tr>
+<td style="text-align: left;">layerMask</td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;">Un masque pour les <em>layers</em> qui doivent interagir avec le rayon. Voir <a href="#filtrer-les-objets">filtrer les objets</a>.</td>
+</tr>
+<tr>
+<td style="text-align: left;">queryTriggerInteraction</td>
+<td style="text-align: left;"><code>QueryTriggerInteraction</code></td>
+<td style="text-align: left;">Indique si le rayon doit interagir avec les <em>colliders</em> de type <em>trigger</em>. Il sont ignorés par défaut.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Par exemple, on veut qu'un personnage pointe un laser devant lui. Le personnage contient une référence sur le laser. Le laser peut pointer 20 m devant. On pointe le laser à partir de l'objet <code>laser</code> dans la direction avant du personnage.</p>
+<div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Exemple de Raycast</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-0-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-0-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-0-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-0-10">10</a></span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Personnage</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">MonoBehaviour</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">    </span><span class="na">[SerializeField]</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="n">GameObject</span><span class="w"> </span><span class="n">laser</span><span class="p">;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">PointerLaser</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="w">        </span><span class="k">if</span><span class="p">(</span><span class="n">Physics</span><span class="p">.</span><span class="n">Raycast</span><span class="p">(</span><span class="n">laser</span><span class="p">.</span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="p">,</span><span class="w"> </span><span class="n">transform</span><span class="p">.</span><span class="n">forward</span><span class="p">,</span><span class="w"> </span><span class="k">out</span><span class="w"> </span><span class="n">RaycastHit</span><span class="w"> </span><span class="n">hit</span><span class="p">,</span><span class="w"> </span><span class="mf">20.0f</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="w">            </span><span class="c1">// Une collision s'est produite, on peut réagir</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="p">}</span>
+</span></code></pre></div></td></tr></table></div>
+<div class="admonition warning">
+<p class="admonition-title">Le point d'origine dans l'objet</p>
+<p>Si le point d'origine du rayon est dans un objet, le <em>collider</em> de celui-ci n'est pas détecté.</p>
+</div>
+<h3 id="travailler-avec-les-collisions">Travailler avec les collisions<a class="headerlink" href="#travailler-avec-les-collisions" title="Permanent link">&para;</a></h3>
+<p>Lorsqu'une collision est détectée, la référence sur le <code>RaycastHit</code> est assignée. La structure <code>RaycastHit</code> possède les champs suivants.</p>
+<div class="center-table">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Paramètres</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">collider</td>
+<td style="text-align: left;">Le composant <em>collider</em> de l'objet frappé par le rayon.</td>
+</tr>
+<tr>
+<td style="text-align: left;">distance</td>
+<td style="text-align: left;">La distance parcourue lorsque le rayon a frappé un objet.</td>
+</tr>
+<tr>
+<td style="text-align: left;">normal</td>
+<td style="text-align: left;">Le vecteur normal de la surface frappée.</td>
+</tr>
+<tr>
+<td style="text-align: left;">point</td>
+<td style="text-align: left;">Le point frappé par le rayon.</td>
+</tr>
+<tr>
+<td style="text-align: left;">rigidbody</td>
+<td style="text-align: left;">Le composant <em>rigidibody</em> de l'objet frappé par le rayon, s'il en possède un.</td>
+</tr>
+<tr>
+<td style="text-align: left;">transform</td>
+<td style="text-align: left;">Le composant <em>transform</em> de l'objet frappé par le rayon.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Dans notre exemple, on peut souhaiter savoir à quel endroit le laser point et récupérer le script <strong>Cible</strong> s'il existe.</p>
+<div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Exemple de Raycast</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-1-10">10</a></span>
+<span class="normal"><a href="#__codelineno-1-11">11</a></span>
+<span class="normal"><a href="#__codelineno-1-12">12</a></span>
+<span class="normal"><a href="#__codelineno-1-13">13</a></span>
+<span class="normal"><a href="#__codelineno-1-14">14</a></span>
+<span class="normal"><a href="#__codelineno-1-15">15</a></span>
+<span class="normal"><a href="#__codelineno-1-16">16</a></span>
+<span class="normal"><a href="#__codelineno-1-17">17</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Personnage</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">MonoBehaviour</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="w">    </span><span class="na">[SerializeField]</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="n">GameObject</span><span class="w"> </span><span class="n">laser</span><span class="p">;</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">PointerLaser</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="w">        </span><span class="k">if</span><span class="p">(</span><span class="n">Physics</span><span class="p">.</span><span class="n">Raycast</span><span class="p">(</span><span class="n">laser</span><span class="p">.</span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="p">,</span><span class="w"> </span><span class="n">transform</span><span class="p">.</span><span class="n">forward</span><span class="p">,</span><span class="w"> </span><span class="k">out</span><span class="w"> </span><span class="n">RaycastHit</span><span class="w"> </span><span class="n">hit</span><span class="p">,</span><span class="w"> </span><span class="mf">20.0f</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8"></a>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="w">            </span><span class="c1">// On pourrait affiché quelque chose pour indiquer que le laser frappe l'objet à ce point</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="w">            </span><span class="n">Debug</span><span class="p">.</span><span class="n">Log</span><span class="p">(</span><span class="s">"Le rayon frappe le point : "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="n">point</span><span class="p">);</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11"></a>
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12"></a><span class="w">            </span><span class="k">if</span><span class="p">(</span><span class="n">hit</span><span class="p">.</span><span class="n">transform</span><span class="p">.</span><span class="n">TryGetComponent</span><span class="o">&lt;</span><span class="n">Cible</span><span class="o">&gt;</span><span class="p">(</span><span class="k">out</span><span class="w"> </span><span class="n">Cible</span><span class="w"> </span><span class="n">cible</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">                </span><span class="c1">// Traitement sur la cible frappée</span>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="w">            </span><span class="p">}</span>
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17"></a><span class="p">}</span>
+</span></code></pre></div></td></tr></table></div>
+<h3 id="filtrer-les-objets">Filtrer les objets<a class="headerlink" href="#filtrer-les-objets" title="Permanent link">&para;</a></h3>
+<p>La technique pour récupérer un composant et limiter dans plusieurs cas pour filtrer les objets. Entre autres, si le rayon frappe un objet qui n'a pas le bon composant. Pour filtrer les objets, on peut utiliser un <em>layerMask</em> (masque de <em>layers</em>). Un masque permet de sélectionner seulement les objets qui sont sur certains <em>layers</em>, les autres seront simplement ignorés par le rayon.</p>
+<div class="admonition info">
+<p class="admonition-title">Rappel sur les <em>layers</em></p>
+<p>Les informations complètes sur les <em>layers</em> sont accessibles sur la page de la <a href=".././collisions/#layers">physique</a>.</p>
+</div>
+<p>Pour travailler avec les masques de <em>layers</em>, on utilise la classe éponyme (<code>LayerMask</code>) et sa méthode <code>GetMask</code> qui retourne le masque qui représente le ou les <em>layers</em> indiqués par leurs noms. On peut aussi inverser un masque avec l'opérateur d'inversion unaire <code>~</code>. Appliqué l'opérateur <code>~</code> permet de pointer sur tous les <em>layers</em>, sauf ceux du masque.</p>
+<p>Continuons l'exemple en positionnant tous les objets qui sont transparents sur le <em>layer</em> appelé <strong>transparent</strong>. De cette façon si un objet transparent se trouve entre le rayon et une cible, il est ignoré. </p>
+<div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Exemple de Raycast</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-2-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-2-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-2-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-2-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-2-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-2-10">10</a></span>
+<span class="normal"><a href="#__codelineno-2-11">11</a></span>
+<span class="normal"><a href="#__codelineno-2-12">12</a></span>
+<span class="normal"><a href="#__codelineno-2-13">13</a></span>
+<span class="normal"><a href="#__codelineno-2-14">14</a></span>
+<span class="normal"><a href="#__codelineno-2-15">15</a></span>
+<span class="normal"><a href="#__codelineno-2-16">16</a></span>
+<span class="normal"><a href="#__codelineno-2-17">17</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Personnage</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">MonoBehaviour</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2"></a>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">    </span><span class="na">[SerializeField]</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="n">GameObject</span><span class="w"> </span><span class="n">laser</span><span class="p">;</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5"></a>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">PointerLaser</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="w">        </span><span class="c1">// Permet de sélectionner juste les objets transparents</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="w">        </span><span class="n">LayerMask</span><span class="w"> </span><span class="n">masqueTransparent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LayerMask</span><span class="p">.</span><span class="n">GetMask</span><span class="p">(</span><span class="s">"transparent"</span><span class="p">);</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9"></a>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="w">        </span><span class="c1">// Le tilde permet d'ignoré les objets transparents.</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="w">        </span><span class="k">if</span><span class="p">(</span><span class="n">Physics</span><span class="p">.</span><span class="n">Raycast</span><span class="p">(</span><span class="n">laser</span><span class="p">.</span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="p">,</span><span class="w"> </span><span class="n">transform</span><span class="p">.</span><span class="n">forward</span><span class="p">,</span><span class="w"> </span><span class="k">out</span><span class="w"> </span><span class="n">RaycastHit</span><span class="w"> </span><span class="n">hit</span><span class="p">,</span><span class="w"> </span><span class="mf">20.0f</span><span class="p">,</span><span class="w"> </span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12"></a><span class="w">            </span><span class="o">~</span><span class="n">masqueTransparent</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13"></a>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14"></a><span class="w">            </span><span class="c1">// ... Inchangé</span>
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17"></a><span class="p">}</span>
+</span></code></pre></div></td></tr></table></div>
+<p>Un autre exemple de masque de <em>layers</em> est présenté dans le <a href="#raycast-de-la-souris"><em>raycast</em> de la caméra</a>.</p>
+<h3 id="frapper-tous-les-objets">Frapper tous les objets<a class="headerlink" href="#frapper-tous-les-objets" title="Permanent link">&para;</a></h3>
+<p>On peut aussi vouloir frapper plusieurs objets avec un rayon, soit pour appliquer une logique de filtration avancée ou parce que la logique du jeu demande de traiter tous les objets sur une même ligne. On utilise alors la méthode <code>RaycastAll</code> qui accepte les mêmes paramètres que <code>Raycast</code> avec une différence. La méthode retourne un tableau de <code>RaycastHit</code> plutôt qu'un booléen et n'accepte donc pas de paramètre de ce type. Il est à noter que les <em>hits</em> ne sont pas nécessairement triés par ordre de distance.</p>
+<p>Voici un exemple de raycast qui traite tout ce qui a été frappé sur son passage.</p>
+<div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Exemple de Raycast</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-3-10">10</a></span>
+<span class="normal"><a href="#__codelineno-3-11">11</a></span>
+<span class="normal"><a href="#__codelineno-3-12">12</a></span>
+<span class="normal"><a href="#__codelineno-3-13">13</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Personnage</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">MonoBehaviour</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2"></a>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="w">    </span><span class="na">[SerializeField]</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4"></a><span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="n">GameObject</span><span class="w"> </span><span class="n">laser</span><span class="p">;</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5"></a>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">PointerLaser</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="w">        </span><span class="n">RaycastHit</span><span class="p">[]</span><span class="w"> </span><span class="n">listeHit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Physics</span><span class="p">.</span><span class="n">RaycastAll</span><span class="p">(</span><span class="n">laser</span><span class="p">.</span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="p">,</span><span class="w"> </span><span class="n">transform</span><span class="p">.</span><span class="n">forward</span><span class="p">,</span><span class="w"> </span><span class="mf">20.0f</span><span class="p">);</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8"></a>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9"></a><span class="w">        </span><span class="k">foreach</span><span class="p">(</span><span class="n">RaycastHit</span><span class="w"> </span><span class="n">hit</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">listeHit</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10"></a><span class="w">            </span><span class="c1">// Traiter le hit </span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13"></a><span class="p">}</span>
+</span></code></pre></div></td></tr></table></div>
+<h2 id="raycast-de-la-souris">Raycast de la souris<a class="headerlink" href="#raycast-de-la-souris" title="Permanent link">&para;</a></h2>
+<p>Pour envoyer un rayon à partir de la position souris, il est possible d'obtenir un rayon (objet <code>Ray</code>) à partir de la caméra. La souris se déplace dans un espace 2D et la caméra est ce qui lui donne un aspect d'être dans le jeu en 3D. C'est donc celle-ci qui est en mesure de définir le bon rayon pour la projeter dans le monde. La méthode <code>RayCast</code> ou <code>RayCastAll</code> peuvent accepter un objet de type <code>Ray</code> plutôt que les paramètres <code>origin</code> et <code>direction</code>.</p>
+<p>Voici un exemple avec la sélection seulement des objets situés sur un <em>layer</em> selectionnable. </p>
+<div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Rayon de la souris</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-4-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-4-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-4-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-4-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-4-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-4-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-4-10">10</a></span>
+<span class="normal"><a href="#__codelineno-4-11">11</a></span>
+<span class="normal"><a href="#__codelineno-4-12">12</a></span>
+<span class="normal"><a href="#__codelineno-4-13">13</a></span>
+<span class="normal"><a href="#__codelineno-4-14">14</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Controleur</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2"></a>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3"></a><span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="n">Camera</span><span class="w"> </span><span class="n">cameraPrincipale</span><span class="p">;</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4"></a>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5"></a><span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">SelectionnerObjet</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6"></a><span class="w">        </span><span class="n">Ray</span><span class="w"> </span><span class="n">ray</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cameraPrincipale</span><span class="p">.</span><span class="n">ScreenPointToRay</span><span class="p">(</span><span class="n">Mouse</span><span class="p">.</span><span class="n">current</span><span class="p">.</span><span class="n">position</span><span class="p">.</span><span class="n">ReadValue</span><span class="p">());</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7"></a><span class="w">        </span><span class="n">LayerMask</span><span class="w"> </span><span class="n">masqueSelectionnable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LayerMask</span><span class="p">.</span><span class="n">GetMask</span><span class="p">(</span><span class="s">"selectionnable"</span><span class="p">);</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8"></a>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">Physics</span><span class="p">.</span><span class="n">Raycast</span><span class="p">(</span><span class="n">ray</span><span class="p">,</span><span class="w"> </span><span class="k">out</span><span class="w"> </span><span class="n">RaycastHit</span><span class="w"> </span><span class="n">hit</span><span class="p">,</span><span class="w"> </span><span class="n">Mathf</span><span class="p">.</span><span class="n">Infinity</span><span class="p">,</span><span class="w"> </span><span class="n">masqueSelectionnable</span><span class="p">))</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10"></a><span class="w">        </span><span class="p">{</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11"></a><span class="w">            </span><span class="c1">// Traitement de la sélection</span>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14"></a><span class="p">}</span>
+</span></code></pre></div></td></tr></table></div>
+<h2 id="le-box-cast-le-capsule-cast-et-le-sphere-cast">Le <em>box cast</em>, le <em>capsule cast</em> et le <em>sphere cast</em><a class="headerlink" href="#le-box-cast-le-capsule-cast-et-le-sphere-cast" title="Permanent link">&para;</a></h2>
+<p>La technique du <em>box cast</em> projette une boîte plutôt qu'un rayon à partir de la source. Cela peut être pratique pour détecter des objets dans une zone, par exemple, un projecteur plutôt qu'un laser. Il est aussi possible de projeter des capsules et des sphères. Toutes ces méthodes diffèrent légèrement avec leurs paramètres.</p>
+<p>Pour la méthode <code>BoxCast</code> qui projette une boîte, il faut indique la dimension de la boîte ainsi que sont orientation. La signature de la méthode <code>BoxCast</code> est :</p>
+<div class="language-c# highlight"><span class="filename">Signature du BoxCast</span><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1">// halfExtends est la moitié des dimensions de la boîte dans chaque direction</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="c1">// orientation est l'orientation de la boîte. Par défaut elle est droite et non orientée comme la projection.</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="k">public</span><span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="nf">BoxCast</span><span class="p">(</span><span class="n">Vector3</span><span class="w"> </span><span class="n">center</span><span class="p">,</span><span class="w"> </span><span class="n">Vector3</span><span class="w"> </span><span class="n">halfExtents</span><span class="p">,</span><span class="w"> </span><span class="n">Vector3</span><span class="w"> </span><span class="n">direction</span><span class="p">,</span><span class="w"> </span><span class="n">Quaternion</span><span class="w"> </span><span class="n">orientation</span><span class="p">,</span><span class="w"> </span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">maxDistance</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">layerMask</span><span class="p">,</span><span class="w"> </span><span class="n">QueryTriggerInteraction</span><span class="w"> </span><span class="n">queryTriggerInteraction</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Pour la méthode <code>CapsuleCast</code> qui projette une capsule, il faut indiquer la structure de la capsule. Une capsule est composée de deux sphères de même rayon. Les sphères sont «&nbsp;reliées&nbsp;» par un cylindre pour compléter la capsule. La signature de la méthode <code>CapsuleCast</code> est :</p>
+<div class="language-c# highlight"><span class="filename">Signature de CapsuleCast</span><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c1">// point1 est le centre de la première capsule</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="c1">// point2 est le centre de la seconde capsule</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="c1">// radius est le rayon de chaque sphère </span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="c1">// La longueur de la capsule est déterminée automatique par la distance entre les centres des sphères</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="k">public</span><span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="nf">CapsuleCast</span><span class="p">(</span><span class="n">Vector3</span><span class="w"> </span><span class="n">point1</span><span class="p">,</span><span class="w"> </span><span class="n">Vector3</span><span class="w"> </span><span class="n">point2</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">radius</span><span class="p">,</span><span class="w"> </span><span class="n">Vector3</span><span class="w"> </span><span class="n">direction</span><span class="p">,</span><span class="w"> </span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">maxDistance</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">layerMask</span><span class="p">,</span><span class="w"> </span><span class="n">QueryTriggerInteraction</span><span class="w"> </span><span class="n">queryTriggerInteraction</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Pour la méthode <code>SphereCast</code> qui projette une sphère, il faut indiquer le rayon de la sphère. L'origine agit comme centre de la sphère. La signature de la méthode <code>SphereCast</code> est :</p>
+<div class="language-c# highlight"><span class="filename">Signature de SphereCast</span><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1">// radius est le rayon de la sphère projetée</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="k">public</span><span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="nf">SphereCast</span><span class="p">(</span><span class="n">Vector3</span><span class="w"> </span><span class="n">origin</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">radius</span><span class="p">,</span><span class="w"> </span><span class="n">Vector3</span><span class="w"> </span><span class="n">direction</span><span class="p">,</span><span class="w"> </span><span class="k">out</span><span class="w"> </span><span class="n">RaycastHit</span><span class="w"> </span><span class="n">hitInfo</span><span class="p">,</span><span class="w">      </span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">maxDistance</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">layerMask</span><span class="p">,</span><span class="w"> </span><span class="n">QueryTriggerInteraction</span><span class="w"> </span><span class="n">queryTriggerInteraction</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Tout comme pour le <em>raycast</em> qui possède une version pour faire des détections multiples, le <em>box cast</em> possède la méthode <a href="https://docs.unity.com/en-us/engine/6000.5/script-reference/unityengine/physics/boxcastall"><code>BoxCastAll</code></a>, le <em>capsule cast</em> la méthode <a href="https://docs.unity.com/en-us/engine/6000.5/script-reference/unityengine/physics/capsulecastall"><code>CapsuleCastAll</code></a> et le <em>sphere cast</em> la méthode <a href="https://docs.unity.com/en-us/engine/6000.5/script-reference/unityengine/physics/spherecastall"><code>SphereCastAll</code></a> et</p>
+<h2 id="le-raycast-dans-linterface-utilisateur">Le raycast dans l'interface utilisateur<a class="headerlink" href="#le-raycast-dans-linterface-utilisateur" title="Permanent link">&para;</a></h2>
+<p>C'est cette technique que Unity utilise pour traiter les clics de souris dans l'interface avec le composant <code>GraphicRaycaster</code> généralement attaché au même <em>game objects</em> qui possède le composant <code>Canvas</code>. </p>
 
 
 
@@ -2621,6 +3594,9 @@
 
 
 
+
+  
+  
 
 
 
@@ -2649,6 +3625,44 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
+        
+          
+          <a href="../collisions/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: Gestion des collisions et la physique">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Précédent
+              </span>
+              <div class="md-ellipsis">
+                Gestion des collisions et la physique
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../coroutines/" class="md-footer__link md-footer__link--next" aria-label="Suivant: Coroutines">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Suivant
+              </span>
+              <div class="md-ellipsis">
+                Coroutines
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
     
   
   <div class="md-footer-meta md-typeset">
