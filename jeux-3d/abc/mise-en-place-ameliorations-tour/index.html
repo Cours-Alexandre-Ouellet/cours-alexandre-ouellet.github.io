@@ -327,6 +327,8 @@
       
         
       
+        
+      
     
     
     
@@ -1080,6 +1082,8 @@
       
         
       
+        
+      
     
     
     
@@ -1195,6 +1199,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../programmer/concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1342,7 +1373,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../programmer/raycast/" class="md-nav__link">
+      <a href="../../programmer/raycast.md" class="md-nav__link">
         
   
   
@@ -2919,7 +2950,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajouter-son.md" class="md-nav__link">
+      <a href="../ajouter-son/" class="md-nav__link">
         
   
   
@@ -2946,7 +2977,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajuster-eclairage.md" class="md-nav__link">
+      <a href="../ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3300,7 +3331,7 @@
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18"></a>
 </span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
-<p>Le contrôleur de jeu est modifié pour qu'on lui ajoute la responsabilité de synchroniser le gestionnaire de souris avec l'<em>InputSystem</em>.</p>
+<p>Le contrôleur de jeu est modifié pour qu'on lui ajoute la responsabilité de synchroniser le gestionnaire de souris avec l'<code>InputSystem</code>.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">ControleurJeu</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
@@ -3439,7 +3470,7 @@
 </span><span id="__span-1-68"><a id="__codelineno-1-68" name="__codelineno-1-68"></a><span class="w">    </span><span class="cp">#endregion</span>
 </span><span id="__span-1-69"><a id="__codelineno-1-69" name="__codelineno-1-69"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
-<p>On ajoute aussi un gestionnaire de souris par défaut dans le contrôleur de jeu pour s'assurer qu'il y a toujours un gestionnaire actif, même lorsque la souris n'interagit pas avec d'autres éléments du jeu. Ce gestionnaire permet de gérer un objet «&nbsp;actif&nbsp; ou «&nbsp;sélectionné&nbsp;» dans le jeu. Une instance de ce composant est ajoutée au <em>game object</em> du contrôleur de jeu. Un événement, <code>ObjetSelectionne</code>, est déclenché chaque fois qu'un nouvel objet est sélectionné, permettant à d'autres systèmes du jeu de réagir à ce changement.</p>
+<p>On ajoute aussi un gestionnaire de souris par défaut dans le contrôleur de jeu pour s'assurer qu'il y a toujours un gestionnaire actif, même lorsque la souris n'interagit pas avec d'autres éléments du jeu. Ce gestionnaire permet de gérer un objet «&nbsp;actif&nbsp; ou «&nbsp;sélectionné&nbsp;» dans le jeu. Une instance de ce composant est ajoutée au <code>GameObject</code> du contrôleur de jeu. Un événement, <code>ObjetSelectionne</code>, est déclenché chaque fois qu'un nouvel objet est sélectionné, permettant à d'autres systèmes du jeu de réagir à ce changement.</p>
 <p>Chaque tour est déplacé vers le <em>layer</em> <strong>Selectionnable</strong> pour que le gestionnaire de souris puisse détecter les clics sur ces objets. Il est important que le lanceur enfant demeure sur le <em>layer</em> <em>default</em> pour éviter qu'il soit également détecté par le gestionnaire de souris.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">GestionnaireSouris</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">  1</a></span>
 <span class="normal"><a href="#__codelineno-2-2">  2</a></span>

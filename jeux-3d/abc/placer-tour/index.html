@@ -327,6 +327,8 @@
       
         
       
+        
+      
     
     
     
@@ -1080,6 +1082,8 @@
       
         
       
+        
+      
     
     
     
@@ -1195,6 +1199,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../programmer/concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1342,7 +1373,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../programmer/raycast/" class="md-nav__link">
+      <a href="../../programmer/raycast.md" class="md-nav__link">
         
   
   
@@ -3013,7 +3044,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajouter-son.md" class="md-nav__link">
+      <a href="../ajouter-son/" class="md-nav__link">
         
   
   
@@ -3040,7 +3071,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajuster-eclairage.md" class="md-nav__link">
+      <a href="../ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3355,8 +3386,8 @@
 <h1 id="gerer-le-placement-des-tours">Gérer le placement des tours<a class="headerlink" href="#gerer-le-placement-des-tours" title="Permanent link">&para;</a></h1>
 <p>Dans cette section, nous allons placer les tours avec un clic de la souris sur les diverses zones de construction disponible. D'abord, nous devrons créer les zones de construction, leur assigner un visuel puis gérer l'événement clic de la souris pour correctement instancier les tours. </p>
 <h2 id="creer-les-zones-de-construction">Créer les zones de construction<a class="headerlink" href="#creer-les-zones-de-construction" title="Permanent link">&para;</a></h2>
-<p>Pour créer les zones de construction, nous allons faire un <em>prefab</em> qui contient seulement un <code>BoxCollider</code> vide. Cette boite de collision servira à détecter le clic de la souris sur une zone de construction lorsqu'une tour sera positionnée. On fait dépasser un peu le <em>collider</em> pour assurer que les clics à angle soient bien détectés.</p>
-<p>Ensuite, on ajoutera un indicateur de zone de construction au-dessus de la zone de construction en utilisant un <em>canvas</em> dans le monde (<em>world space</em>). Ce <em>canvas</em> contiendra uniquement une image qui pointe à la caméra. Le fait de faire pointer une image constamment à la caméra est appelé <em>billboard</em>, et Unity n'a pas de méthode pour gérer cela, il faudra donc créer un script pour effectuer cette gestion.</p>
+<p>Pour créer les zones de construction, nous allons faire un <code>Prefab</code> qui contient seulement un <code>BoxCollider</code> vide. Cette boite de collision servira à détecter le clic de la souris sur une zone de construction lorsqu'une tour sera positionnée. On fait dépasser un peu le <em>collider</em> pour assurer que les clics à angle soient bien détectés.</p>
+<p>Ensuite, on ajoutera un indicateur de zone de construction au-dessus de la zone de construction en utilisant un <code>Canvas</code> dans le monde (<em>world space</em>). Ce <code>Canvas</code> contiendra uniquement une image qui pointe à la caméra. Le fait de faire pointer une image constamment à la caméra est appelé <em>billboard</em>, et Unity n'a pas de méthode pour gérer cela, il faudra donc créer un script pour effectuer cette gestion.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Billborad</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -3469,7 +3500,7 @@
 </span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="preparer-linterface">Préparer l'interface<a class="headerlink" href="#preparer-linterface" title="Permanent link">&para;</a></h2>
-<p>On doit ensuite préparer l'interface pour gérer le placement des tours. On ajoutera un <em>canvas</em> pour une interface qui couvre le jeu (<em>overlay</em>). Cette interface devrait créer en même temps un <strong>EventSystem</strong> qu'il est important de conserver. Avant de commencer à travailler l'interface, il faut ajuster le <code>CanvasScaler</code> afin maintenir la clarté de l'interface lors de changement de résolution.  </p>
+<p>On doit ensuite préparer l'interface pour gérer le placement des tours. On ajoutera un <code>Canvas</code> pour une interface qui couvre le jeu (<em>overlay</em>). Cette interface devrait créer en même temps un <code>EventSystem</code> qu'il est important de conserver. Avant de commencer à travailler l'interface, il faut ajuster le <code>CanvasScaler</code> afin maintenir la clarté de l'interface lors de changement de résolution.  </p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../../images/ui-overlay.png"><img :=":" alt="Configuration de l'interface utilisateur." src="../../images/ui-overlay.png" style="display: block; margin: 0 auto;" width="400" /></a></p>
 <figcaption>
@@ -3491,7 +3522,7 @@
 </figure>
 <h2 id="instancier-la-tour">Instancier la tour<a class="headerlink" href="#instancier-la-tour" title="Permanent link">&para;</a></h2>
 <p>Une fois l'interface mise en place, on peut commencer à programmer la logique pour placer les tours. D'abord, il faut créer une tour lorsqu'on appuie sur le bouton. Pour l'instant, on ne fera que des tours de l'élément feu. Pour réagir au clic d'un bouton, il faut associer une méthode à l'événement <em>OnClick</em> du composant <code>Button</code>.</p>
-<p>Pour gérer les tours, on fera une classe appelée <code>FabriqueTour</code> dont le rôle sera de gérer la création des tours. Cette classe sera attachée au <em>game object</em> <strong>ZonesContruction</strong>.</p>
+<p>Pour gérer les tours, on fera une classe appelée <code>FabriqueTour</code> dont le rôle sera de gérer la création des tours. Cette classe sera attachée au <code>Game object</code> <strong>ZonesContruction</strong>.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">FabriqueTour</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
@@ -3556,7 +3587,7 @@
 <li>Ajouter une méthode qui détecte où la souris pointe dans le monde</li>
 <li>Déplacer la tour à cette position</li>
 </ol>
-<p>On ajoute une action appelée <strong>DeplacerSouris</strong> qui permet de suivre le mouvement de la souris. Cette action est de type <em>value</em> et son type de contrôle est <em>Vector2</em>. On lui associe un seul <em>binding</em>, la position de la souris (<em>Position [Mouse]</em>).</p>
+<p>On ajoute une action appelée <strong>DeplacerSouris</strong> qui permet de suivre le mouvement de la souris. Cette action est de type <em>value</em> et son type de contrôle est <em>Vector2</em>. On lui associe un seul <code>binding</code>, la position de la souris (<em>Position [Mouse]</em>).</p>
 <p>Dans le code, on ajoute une méthode pour gérer l'événement et le code pour écouter l'événement.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Déplacer la tour</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
@@ -3688,7 +3719,7 @@
 <p>À ce moment-ci, le rayon va frapper le volume qui contient la caméra. Il pourrait aussi frapper d'autres objets, donc nous allons isoler sur un <em>layer</em> dédié la «&nbsp;Carte&nbsp;». Sur ce <em>layer</em> nous mettrons la carte, <strong>mais pas ses enfants</strong> ainsi que les zones de construction et tous les enfants. De cette façon si la souris passe sur un autre objet, celui-ci sera ignoré.</p>
 <p>La méthode <code>GetMask</code> permet de générer correctement le masque qui détecte seulement les objets sur le <em>layer</em> <strong>Carte</strong>.</p>
 <h2 id="detecter-le-clic-sur-un-objet">Détecter le clic sur un objet<a class="headerlink" href="#detecter-le-clic-sur-un-objet" title="Permanent link">&para;</a></h2>
-<p>Pour détecter le clic, il faudra ajouter une nouvelle action pour le clic gauche de la souris. Cette action appelée <strong>ClicGauche</strong> est de type <em>button</em> et possède un seul <em>binding</em>, le clic gauche (<em>Left Button [Mouse]</em>).</p>
+<p>Pour détecter le clic, il faudra ajouter une nouvelle action pour le clic gauche de la souris. Cette action appelée <strong>ClicGauche</strong> est de type <em>button</em> et possède un seul <code>binding</code>, le clic gauche (<em>Left Button [Mouse]</em>).</p>
 <p>Dans le code, on doit ajouter la gestion de l'événement et une méthode qui permet de détecter le clic.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">FabriqueTour</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
@@ -3884,7 +3915,7 @@
 <p>Finalement, on va s'assurer d'afficher les zones de construction seulement lorsqu'on place une tour et d'afficher seulement celles qui n'ont pas de tour. En faisant cela, on évite de pouvoir placer deux tours dans la même zone. On trouvera toutes les zones de construction en utilisant une recherche dans le code plutôt que de les assigner manuellement dans l'interface.</p>
 <div class="admonition tips">
 <p class="admonition-title">Trouver des enfants</p>
-<p>Les méthodes pour trouver un <em>game object</em> quelconque sont lentes. On préfère limiter la recherche à une partie de la hiérarchie. Pour parcourir tous les enfants, on peut faire une boucle <code>foreach</code> sur le <em>transform</em> et cela retourne les composants <code>Transform</code> de chaque enfant.</p>
+<p>Les méthodes pour trouver un <code>GameObject</code> quelconque sont lentes. On préfère limiter la recherche à une partie de la hiérarchie. Pour parcourir tous les enfants, on peut faire une boucle <code>foreach</code> sur le <code>transform</code> et cela retourne les composants <code>Transform</code> de chaque enfant.</p>
 </div>
 <p>Le code final est le suivant, les modifications pour l'ajout ou le masquage des zones de construction est souligné.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">FabriqueTour</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">  1</a></span>

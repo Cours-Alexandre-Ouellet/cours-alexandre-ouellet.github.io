@@ -327,6 +327,8 @@
       
         
       
+        
+      
     
     
     
@@ -1080,6 +1082,8 @@
       
         
       
+        
+      
     
     
     
@@ -1195,6 +1199,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../programmer/concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1342,7 +1373,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../programmer/raycast/" class="md-nav__link">
+      <a href="../../programmer/raycast.md" class="md-nav__link">
         
   
   
@@ -2919,7 +2950,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajouter-son.md" class="md-nav__link">
+      <a href="../ajouter-son/" class="md-nav__link">
         
   
   
@@ -2946,7 +2977,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajuster-eclairage.md" class="md-nav__link">
+      <a href="../ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3244,7 +3275,7 @@
 
 <h1 id="deplacement-des-ennemis">Déplacement des ennemis<a class="headerlink" href="#deplacement-des-ennemis" title="Permanent link">&para;</a></h1>
 <p>La gestion du déplacement des ennemis se fera en utilisant un <em>NavMesh</em> pour gérer les zones accessibles. Le package <em>AI Navigation</em> doit avoir été ajouté au projet. Il est généralement installé par défaut.</p>
-<p>Cette méthode de déplacement est la troisième (après le déplacement par le <em>transform</em> et celui par les <em>rigidbody</em>) méthode de Unity. Elle permet de définir un agent IA qui déplace un objet selon des paramètres donnés.</p>
+<p>Cette méthode de déplacement est la troisième (après le déplacement par le <code>transform</code> et celui par les <code>rigidbody</code>) méthode de Unity. Elle permet de définir un agent IA qui déplace un objet selon des paramètres donnés.</p>
 <h2 id="le-nav-mesh">Le Nav Mesh<a class="headerlink" href="#le-nav-mesh" title="Permanent link">&para;</a></h2>
 <p>D'abord, il faut ajouter le composant <code>NavMeshSurface</code> à la carte. Ce composant définit une région de déplacement pour les agents. Dans notre cas, on va générer le mesh pour un nouveau type d'agent, l'agent cube. Cet agent pourra monter des pentes très prononcés, mais ne pourra pas monter des marches. Cela correspond donc à la restriction donnée à notre carte où un ennemi doit monter les pentes pour avoir accès au plateau supérieur.</p>
 <figure>

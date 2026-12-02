@@ -327,6 +327,8 @@
       
         
       
+        
+      
     
     
     
@@ -1080,6 +1082,8 @@
       
         
       
+        
+      
     
     
     
@@ -1195,6 +1199,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../programmer/concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1342,7 +1373,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../programmer/raycast/" class="md-nav__link">
+      <a href="../../programmer/raycast.md" class="md-nav__link">
         
   
   
@@ -2986,7 +3017,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajouter-son.md" class="md-nav__link">
+      <a href="../ajouter-son/" class="md-nav__link">
         
   
   
@@ -3013,7 +3044,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajuster-eclairage.md" class="md-nav__link">
+      <a href="../ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3334,7 +3365,7 @@
 <h1 id="gestion-de-la-camera">Gestion de la caméra<a class="headerlink" href="#gestion-de-la-camera" title="Permanent link">&para;</a></h1>
 <h2 id="utiliser-cinemachine">Utiliser cinemachine<a class="headerlink" href="#utiliser-cinemachine" title="Permanent link">&para;</a></h2>
 <p>Il faut d'abord <a href="../../programmer/package-manager/">installer le package</a> Cinemachine. Ce package permet de gérer plus facilement les mouvements de caméra en offrant plusieurs composants dédiés. <strong>Cinemachine ne remplace pas la caméra de Unity.</strong> Le principe est que l'on attache le composant <code>Cinemachine Brain</code> à la caméra, puis on crée une caméra Cinemachine qui sera l'objet que l'on va configurer. Le <em>brain</em>, va ensuite traiter cette information pour positionner correctement l'objet caméra dans le jeu.</p>
-<p>Dans le cas du projet ABC, on va utiliser une caméra libre, donc on va avoir un objet (<em>tracking target</em>) qui représentera la cible de la caméra. En déplaçant cet objet dans le jeu, on va pouvoir forcer Cinemachine à suivre cet objet et ainsi avoir un mouvement de caméra. Donc, il faut créer deux <em>Game Objects</em>, un pour la caméra virtuelle, un pour la cible.</p>
+<p>Dans le cas du projet ABC, on va utiliser une caméra libre, donc on va avoir un objet (<em>tracking target</em>) qui représentera la cible de la caméra. En déplaçant cet objet dans le jeu, on va pouvoir forcer Cinemachine à suivre cet objet et ainsi avoir un mouvement de caméra. Donc, il faut créer deux <em>GameObjects</em>, un pour la caméra virtuelle, un pour la cible.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../../images/cameras-base.png"><img :=":" alt="Structure des objet de la caméra" src="../../images/cameras-base.png" style="display: block; margin: 0 auto;" width="300" /></a></p>
 <figcaption>
@@ -3375,13 +3406,13 @@
 <figure>
 <p><a class="glightbox" data-type="image" href="../../images/input-action-1.png"><img :=":" alt="Configuration des actions" src="../../images/input-action-1.png" style="display: block; margin: 0 auto;" width="800" /></a></p>
 <figcaption>
-<p>Configuration des <em>actions</em></p>
+<p>Configuration des <code>Actions</code></p>
 </figcaption>
 </figure>
 <div class="admonition warning">
 <p class="admonition-title">Ne pas toucher au actionMap du UI</p>
 </div>
-<p>Ensuite, on ajoute un <em>Game Object</em> vide qui contient un composant <code>PlayerInput</code> régler sur notre liste d'<em>actions</em>. Le comportement utilisé dans le projet est <em>Invoke c sharp event</em>. Cette méthode plus avancée, mais dont nous aurons besoin demande de comprendre les bases de la <a href="../../programmer/evenements/">programmation événementielle</a>.</p>
+<p>Ensuite, on ajoute un <code>GameObject</code> vide qui contient un composant <code>PlayerInput</code> régler sur notre liste d'<em>actions</em>. Le comportement utilisé dans le projet est <em>Invoke c sharp event</em>. Cette méthode plus avancée, mais dont nous aurons besoin demande de comprendre les bases de la <a href="../../programmer/evenements/">programmation événementielle</a>.</p>
 <h3 id="le-script-du-deplacement">Le script du déplacement<a class="headerlink" href="#le-script-du-deplacement" title="Permanent link">&para;</a></h3>
 <p>On présente ici seulement la partie déplacement, les autres mouvements seront présentés plus loin et suivent la même organisation.</p>
 <div class="language-csharp highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">CibleCamera</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
@@ -3565,12 +3596,12 @@
 </span><span id="__span-0-90"><a id="__codelineno-0-90" name="__codelineno-0-90"></a><span class="w">    </span><span class="cp">#endregion</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Pour comprendre ce script, on va le parcourir du bas vers le haut.</p>
-<p>Ce script exécute un mouvement de la cible à chaque <em>frame</em> avec la méthode <code>DeplacerCamera</code> appelée du <code>Update</code>. La variable <code>deplacement</code> contient un vecteur 2D avec les données de la personne qui joue sur les touches appuyées. Par exemple, appuyer sur «&nbsp;W&nbsp;» retourne le vecteur <span class="arithmatex">\((0, 1)\)</span> qui représente un déplacement vers l'avant, donc <em>forward</em> de l'objet. L'appel de <code>Scale</code> permet de garder le mouvement dans le plan XZ, un problème qui surviendra quand on changera l'inclinaison de la caméra. L'appel de <code>Normalize</code> assure que le vecteur a une longueur unitaire, ce qui évite de se déplacer plus vite en diagonale qu'en ligne droite. On affecte ensuite la position de la cible avec la valeur calculée de la prochaine position.</p>
-<p>Pour changer la valeur de la variable <code>deplacement</code>, on doit regarder les méthodes <code>CommencerDeplacement</code> qui lit la valeur à partir du contrôle bidirectionnelle. La lecture du contexte dans un <code>Vector2</code> permet de savoir quelles sont les touches appuyées. Lorsqu'aucune touche n'est appuyée, alors le déplacement est nul.</p>
-<p>Dans la méthode <code>Start</code>, on trouve l'action liée au déplacement. Elle est dans la <em>action map</em> <strong>player</strong> et s'appelle <strong>DeplacerCamera</strong>, donc son chemin d'accès dans les actions est <code>player/DeplacerCamera</code>. La variable <code>controle</code> contient une référence au <code>PlayerInput</code>. Ensuite, on lie le <em>callback</em> <code>performed</code> au début du déplacement. Si l'on utilise le <em>callback</em> <code>started</code>, le mouvement ne prendra pas en charge les changements de direction. Le <em>callback</em> <code>canceled</code> pour sa part est appelée lorsque toutes les touches sont relâchées. Lorsque l'<em>Input System</em> lancera l'événement que le contrôle <strong>DeplacerCamera</strong> a eu exécuté, la méthode <code>CommencerDeplacement</code> est appelée. On s'assure de libérer les références dans un OnDestroy pour éviter les erreurs de <code>NullReferenceException</code>.</p>
+<p>Ce script exécute un mouvement de la cible à chaque <em>frame</em> avec la méthode <code>DeplacerCamera</code> appelée du <code>Update</code>. La variable <code class="language-c# highlight"><span class="n">deplacement</span></code> contient un vecteur 2D avec les données de la personne qui joue sur les touches appuyées. Par exemple, appuyer sur «&nbsp;W&nbsp;» retourne le vecteur <span class="arithmatex">\((0, 1)\)</span> qui représente un déplacement vers l'avant, donc la direction <code>forward</code> de l'objet. L'appel de <code>Scale</code> permet de garder le mouvement dans le plan XZ, un problème qui surviendra quand on changera l'inclinaison de la caméra. L'appel de <code>Normalize</code> assure que le vecteur a une longueur unitaire, ce qui évite de se déplacer plus vite en diagonale qu'en ligne droite. On affecte ensuite la position de la cible avec la valeur calculée de la prochaine position.</p>
+<p>Pour changer la valeur de la variable <code class="language-c# highlight"><span class="n">deplacement</span></code>, on doit regarder les méthodes <code>CommencerDeplacement</code> qui lit la valeur à partir du contrôle bidirectionnelle. La lecture du contexte dans un <code>Vector2</code> permet de savoir quelles sont les touches appuyées. Lorsqu'aucune touche n'est appuyée, alors le déplacement est nul.</p>
+<p>Dans la méthode <code>Start</code>, on trouve l'action liée au déplacement. Elle est dans la <code>Action Map</code> <em>player</em> et s'appelle <em>DeplacerCamera</em>, donc son chemin d'accès dans les actions est <code>player/DeplacerCamera</code>. La variable <code>controle</code> contient une référence au <code>PlayerInput</code>. Ensuite, on lie le <em>callback</em> <code>performed</code> au début du déplacement. Si l'on utilise le <em>callback</em> <code>started</code>, le mouvement ne prendra pas en charge les changements de direction. Le <em>callback</em> <code>canceled</code> pour sa part est appelée lorsque toutes les touches sont relâchées. Lorsque l'<em>Input System</em> lancera l'événement que le contrôle <em>DeplacerCamera</em> a eu exécuté, la méthode <code>CommencerDeplacement</code> est appelée. On s'assure de libérer les références dans un OnDestroy pour éviter les erreurs de <code>NullReferenceException</code>.</p>
 <h2 id="confiner-la-camera">Confiner la caméra<a class="headerlink" href="#confiner-la-camera" title="Permanent link">&para;</a></h2>
 <p>Pour éviter que la caméra ne quitte la zone de jeu, il faut appliquer une méthode de confinement de celle-ci. Avec des valeurs comme des rotations, c'est facile de limiter les valeurs qu'elles peuvent prendre, mais cela est plus complexe en 2D. La technique retenue est de mettre une boîte de collision (<code>BoxCollider</code>) autour du monde. Cette boîte va garder la cible à l'intérieur en provoquant des collisions si la cible essaie de sortir. Plutôt que d'utiliser des collisions physiques, on va plutôt utiliser les limites (<em>bounds</em>) de cette boîte. Toutefois, pour éviter les problèmes avec les autres composants, il est important de configurer ce <code>BoxCollider</code> adéquatement.</p>
-<p>Dans la structure du projet, l'objet qui contient le <code>BoxCollider</code> est <em>Game Object</em> vide enfant du <em>prefab</em> de la carte.</p>
+<p>Dans la structure du projet, l'objet qui contient le <code>BoxCollider</code> est <code>GameObject</code> vide enfant du <code>prefab</code> de la carte.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../../images/volume-monde.png"><img :=":" alt="Configuration du volume du monde" src="../../images/volume-monde.png" style="display: block; margin: 0 auto;" width="400" /></a></p>
 <figcaption>

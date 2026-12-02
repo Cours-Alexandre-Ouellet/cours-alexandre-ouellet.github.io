@@ -331,6 +331,8 @@
       
         
       
+        
+      
     
     
     
@@ -1083,6 +1085,8 @@
       
         
       
+        
+      
     
     
     
@@ -1201,6 +1205,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1351,7 +1382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../raycast/" class="md-nav__link">
+      <a href="../raycast.md" class="md-nav__link">
         
   
   
@@ -2974,7 +3005,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajouter-son.md" class="md-nav__link">
+      <a href="../../abc/ajouter-son/" class="md-nav__link">
         
   
   
@@ -3001,7 +3032,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajuster-eclairage.md" class="md-nav__link">
+      <a href="../../abc/ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3156,6 +3187,8 @@
   
     
     
+      
+        
       
         
       
@@ -3345,16 +3378,16 @@
 <h2 id="volume-et-effets"><em>Volume</em> et effets<a class="headerlink" href="#volume-et-effets" title="Permanent link">&para;</a></h2>
 <p>Pour modifier le visuel d'un jeu, on peut appliquer des effets après le rendu visuel, ce que l'on appelle <em>post processing</em>. Ces effets sont calculés après l'application des animations et des <em>shaders</em>, mais avant l'affichage à l'utilisateur. Ceux-ci ne modifient pas les <em>meshes</em> et n'ont pas d'impact sur l'engin physique. Les effets sont appliqués à une zone appelée <em>Volume</em> à l'aide de surcharge du <em>Volume Profile</em></p>
 <h3 id="volume"><em>Volume</em><a class="headerlink" href="#volume" title="Permanent link">&para;</a></h3>
-<p>Les <em>Volume</em> s'ajoute comme composant d'un <em>Game object</em>. On utilise un <em>Game object</em> vide afin de correctement organiser le projet. Le composant <em>Volume</em> comporte quatre paramètres à ajuster :</p>
+<p>Les <em>Volume</em> s'ajoute comme composant d'un <code>GameObject</code>. On utilise un <code>GameObject</code> vide afin de correctement organiser le projet. Le composant <em>Volume</em> comporte quatre paramètres à ajuster :</p>
 <ul>
 <li>
-<p><em>Mode</em> : détermine si le <em>Volume</em> s'applique à l'intégralité de la scène (<em>Global</em>) ou à une partie de la scène (<em>Local</em>). Dans le cas où le <em>Volume</em> s'applique à une partie de la scène, il faut préciser celle-ci en ajoutant un <em>BoxCollider</em> au <em>Game object</em>. Les limites du <em>BoxCollider</em> fixent les limites du <em>Volume</em>.</p>
+<p><em>Mode</em> : détermine si le <em>Volume</em> s'applique à l'intégralité de la scène (<em>Global</em>) ou à une partie de la scène (<em>Local</em>). Dans le cas où le <em>Volume</em> s'applique à une partie de la scène, il faut préciser celle-ci en ajoutant un <code>BoxCollider</code> au <code>GameObject</code>. Les limites du <code>BoxCollider</code> fixent les limites du <em>Volume</em>.</p>
 </li>
 <li>
 <p><em>Weight</em> et <em>Priority</em> : détermine la prépondérance des effets si un même objet se retrouve dans plusieurs <em>Volume</em>. Évidemment, si l'on utilise qu'un seul <em>Volume</em>, il n'est pas nécessaire de modifier ces valeurs.</p>
 </li>
 <li>
-<p><em>Profile</em> : contient un asset de type <em>Volume Profile</em> qui détermine les effets appliqués dans le <em>Volume</em>. Le bouton <em><strong>New</strong></em> permet de créer un nouvel asset de ce type.</p>
+<p><em>Profile</em> : contient un asset de type <em>Volume Profile</em> qui détermine les effets appliqués dans le <em>Volume</em>. Le bouton <strong>New</strong> permet de créer un nouvel asset de ce type.</p>
 </li>
 </ul>
 <figure>
@@ -3364,7 +3397,7 @@
 </figcaption>
 </figure>
 <h3 id="effets">Effets<a class="headerlink" href="#effets" title="Permanent link">&para;</a></h3>
-<p>Les effets sont déterminer par le <em>Volume Profile</em> attaché au <em>Volume</em>. On peut modifier le <em>Volume Profile</em> directement dans l'inspecteur du <em>Volume</em>. Pour ajouter un nouvel effet, on ajoute une surcharge avec le bouton <em><strong>Add Override</strong></em>. </p>
+<p>Les effets sont déterminer par le <em>Volume Profile</em> attaché au <em>Volume</em>. On peut modifier le <em>Volume Profile</em> directement dans l'inspecteur du <em>Volume</em>. Pour ajouter un nouvel effet, on ajoute une surcharge avec le bouton <strong>Add Override</strong>. </p>
 <p>Chaque effet peut être activé ou désactivé à l'aide de la case à cocher près du nom. En cliquant sur la bord de titre de l'effet, on peut modifier sa configuration. La <a href="https://docs.unity3d.com/6000.0/Documentation/Manual/urp/EffectList.html">liste complète des effets</a>
  peut être retrouvée sur le site d'Unity (version 17 de <em>URP</em>).</p>
 <p>Voici un aperçu de quelques effets.</p>

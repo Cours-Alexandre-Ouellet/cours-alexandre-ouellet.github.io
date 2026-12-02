@@ -327,6 +327,8 @@
       
         
       
+        
+      
     
     
     
@@ -1080,6 +1082,8 @@
       
         
       
+        
+      
     
     
     
@@ -1195,6 +1199,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../programmer/concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1342,7 +1373,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../programmer/raycast/" class="md-nav__link">
+      <a href="../../programmer/raycast.md" class="md-nav__link">
         
   
   
@@ -2930,7 +2961,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajouter-son.md" class="md-nav__link">
+      <a href="../ajouter-son/" class="md-nav__link">
         
   
   
@@ -2957,7 +2988,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajuster-eclairage.md" class="md-nav__link">
+      <a href="../ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3268,11 +3299,11 @@
 
 
 <h1 id="amelioration-des-tours-donnees">Amélioration des tours - données<a class="headerlink" href="#amelioration-des-tours-donnees" title="Permanent link">&para;</a></h1>
-<p>On met en place un système qui permet au tour de progresser de niveau. La mise à niveau demande une animation pour indiquer visuellement qu'il se passe quelque chose. Une approche simpliste serait de simplement changer le gameObject de la tour lorsqu'elle est changée. Toutefois, cette méthode perd la référence sur le script de la tour et complique la gestion des états. Pour cette raison, nous allons conserver le même <strong>GameObject</strong> et simplement modifier quelques valeurs pour refléter le nouveau niveau de la tour.</p>
+<p>On met en place un système qui permet au tour de progresser de niveau. La mise à niveau demande une animation pour indiquer visuellement qu'il se passe quelque chose. Une approche simpliste serait de simplement changer le gameObject de la tour lorsqu'elle est changée. Toutefois, cette méthode perd la référence sur le script de la tour et complique la gestion des états. Pour cette raison, nous allons conserver le même <code>GameObject</code> et simplement modifier quelques valeurs pour refléter le nouveau niveau de la tour.</p>
 <p>Dans la prochaine section, nous verrons comment animer les éléments visuels de la tour lors de son amélioration.</p>
 <h2 id="structurer-les-donnees-de-la-tour">Structurer les données de la tour<a class="headerlink" href="#structurer-les-donnees-de-la-tour" title="Permanent link">&para;</a></h2>
-<p>Pour mieux gérer les différents niveaux de la tour, il est utile de structurer les données associées à chaque niveau. Une approche consiste à utiliser des <strong>Scriptable Objects</strong> pour définir les caractéristiques de chaque niveau, comme les dégâts, la portée et le coût d'amélioration. Cela permet de séparer les données de la logique et de faciliter les modifications sans toucher au code. Cela nous permettra aussi de changer le modèle utilisé pour représenter la tour.</p>
-<p>Nous ferons donc un type de donnée <code>NiveauTour</code> sous forme de <strong>Scriptable Object</strong> pour représenter les caractéristiques de chaque niveau de la tour. Une tour sera responsable d'appliquer ce modèle lors d'une amélioration. Pour la représentation visuelle, nous pourrons changer le <code>Mesh</code> de la tour en fonction du niveau. Les <em>materials</em> sont identiques, donc nous n'avons pas à les modifier, mais eux aussi pourraient être changés.</p>
+<p>Pour mieux gérer les différents niveaux de la tour, il est utile de structurer les données associées à chaque niveau. Une approche consiste à utiliser des <code>Scriptable Objects</code> pour définir les caractéristiques de chaque niveau, comme les dégâts, la portée et le coût d'amélioration. Cela permet de séparer les données de la logique et de faciliter les modifications sans toucher au code. Cela nous permettra aussi de changer le modèle utilisé pour représenter la tour.</p>
+<p>Nous ferons donc un type de donnée <code>NiveauTour</code> sous forme de <code>Scriptable Object</code> pour représenter les caractéristiques de chaque niveau de la tour. Une tour sera responsable d'appliquer ce modèle lors d'une amélioration. Pour la représentation visuelle, nous pourrons changer le <code>Mesh</code> de la tour en fonction du niveau. Les <em>materials</em> sont identiques, donc nous n'avons pas à les modifier, mais eux aussi pourraient être changés.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">NiveauTour</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -3348,7 +3379,7 @@
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="la-machine-a-etats">La machine à états<a class="headerlink" href="#la-machine-a-etats" title="Permanent link">&para;</a></h2>
-<p>Le changement de niveau correspondra à un état de la machine à état. Lorsque le changement est fait, la tour revient dans son état <strong>attaque</strong>. À la fin de l'état, le nouveau niveau est appliqué. On ajoute également un niveau maximal comme constante de la tour. La transition vers l'état d'amélioration ne sera possible que si le niveau actuel est inférieur au niveau maximal et si le joueur appuie sur le bouton d'amélioration.</p>
+<p>Le changement de niveau correspondra à un état de la machine à état. Lorsque le changement est fait, la tour revient dans son état <code>Attaque</code>. À la fin de l'état, le nouveau niveau est appliqué. On ajoute également un niveau maximal comme constante de la tour. La transition vers l'état d'amélioration ne sera possible que si le niveau actuel est inférieur au niveau maximal et si le joueur appuie sur le bouton d'amélioration.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Tour</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>

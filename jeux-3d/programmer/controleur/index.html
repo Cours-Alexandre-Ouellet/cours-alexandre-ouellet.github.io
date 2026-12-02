@@ -331,6 +331,8 @@
       
         
       
+        
+      
     
     
     
@@ -1083,6 +1085,8 @@
       
         
       
+        
+      
     
     
     
@@ -1201,6 +1205,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1351,7 +1382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../raycast/" class="md-nav__link">
+      <a href="../raycast.md" class="md-nav__link">
         
   
   
@@ -2907,7 +2938,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajouter-son.md" class="md-nav__link">
+      <a href="../../abc/ajouter-son/" class="md-nav__link">
         
   
   
@@ -2934,7 +2965,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajuster-eclairage.md" class="md-nav__link">
+      <a href="../../abc/ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3089,6 +3120,8 @@
   
     
     
+      
+        
       
         
       
@@ -3597,7 +3630,7 @@
 <li>Les objets d’UI sont gérés dans leur propre contrôleur (ce ne sont pas des objets de jeu à proprement parler).</li>
 <li>Les actions de fin de partie sont regroupées dans une méthode et un booléen gère le type de partie.</li>
 <li>Une coroutine gère le temps de recherche et peut être arrêtée en fin de partie.</li>
-<li>On arrête la coroutine par elle-même (<em>la plupart des utilisations de StopCoroutine peuvent être évitées en utilisant un design adéquat du code</em>). Si l'objet a été trouvé, alors <code class="language-c# highlight"><span class="n">ObjetTrouve</span></code> est <em>true</em> et on lance les actions de fin avec le paramètre <code class="language-c# highlight"><span class="n">victoire</span></code> à <em>true</em>, si le délai a expiré, alors <code class="language-c# highlight"><span class="n">ObjetTrouve</span></code> est <em>false</em>, et on lance la fin avec une <code class="language-c# highlight"><span class="n">victoire</span></code> à <em>false</em>. </li>
+<li>On arrête la coroutine par elle-même (<em>la plupart des utilisations de StopCoroutine peuvent être évitées en utilisant un design adéquat du code</em>). Si l'objet a été trouvé, alors <code class="language-c# highlight"><span class="n">ObjetTrouve</span></code> est <code class="language-c# highlight"><span class="k">true</span></code> et on lance les actions de fin avec le paramètre <code class="language-c# highlight"><span class="n">victoire</span></code> à <code class="language-c# highlight"><span class="k">true</span></code>, si le délai a expiré, alors <code class="language-c# highlight"><span class="n">ObjetTrouve</span></code> est <code class="language-c# highlight"><span class="k">false</span></code>, et on lance la fin avec une <code class="language-c# highlight"><span class="n">victoire</span></code> à <code class="language-c# highlight"><span class="k">false</span></code> . </li>
 </ul>
 <h2 id="le-probleme-du-couplage">Le problème du couplage<a class="headerlink" href="#le-probleme-du-couplage" title="Permanent link">&para;</a></h2>
 <p>Le contrôleur de jeu voit tous les éléments, ce qui peut devenir un problème si le jeu gère beaucoup d'éléments. On peut utiliser un <a href=".././evenements/">événement</a> pour gérer la situation. Chaque objet est responsable d'écouter les événements <code class="language-c# highlight"><span class="n">onFinPartie</span></code> et <code class="language-c# highlight"><span class="n">onChangementTempsDisponible</span></code> d'exécuter ses actions à ce moment.</p>

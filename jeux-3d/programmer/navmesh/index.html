@@ -331,6 +331,8 @@
       
         
       
+        
+      
     
     
     
@@ -1083,6 +1085,8 @@
       
         
       
+        
+      
     
     
     
@@ -1201,6 +1205,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1351,7 +1382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../raycast/" class="md-nav__link">
+      <a href="../raycast.md" class="md-nav__link">
         
   
   
@@ -3007,7 +3038,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajouter-son.md" class="md-nav__link">
+      <a href="../../abc/ajouter-son/" class="md-nav__link">
         
   
   
@@ -3034,7 +3065,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajuster-eclairage.md" class="md-nav__link">
+      <a href="../../abc/ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3189,6 +3220,8 @@
   
     
     
+      
+        
       
         
       
@@ -3354,9 +3387,9 @@
 <p>Pour chaque agent, on doit préciser 4 groupes de paramètre :</p>
 <ol>
 <li>Le type d'agent qui détermine la forme et la façon dont il parcourt le <em>navmesh</em>. Le <em>base offset</em> permet de corriger la hauteur pour une instance particulière de l'agent.</li>
-<li>Le groupe <em><strong>Steering</strong></em> possède les paramètres pour gérer la façon dont le déplacement se fait (vitesse, accélération) et le comportement quand l'agent approche de la destination, à savoir, s'il s'arrête seul et à quelle distance il le fait.</li>
-<li>Le groupe <em><strong>Obstacle Avoidance</strong></em> détermine la précision de calcul pour les obstacles dynamiques. Plus les paramètres sont précis, moins le risque de collision est grand, mais plus le système consomme de ressources de calcul.</li>
-<li>Le groupe <em><strong>Path finding</strong></em> permet de configurer si l'agent peut changer de <em>navmesh</em> ou s'il y a certaines zones qui lui sont inaccessibles. Ce denier paramètre est davantage exploré dans la configuration de la surface.</li>
+<li>Le groupe <em>Steering</em> possède les paramètres pour gérer la façon dont le déplacement se fait (vitesse, accélération) et le comportement quand l'agent approche de la destination, à savoir, s'il s'arrête seul et à quelle distance il le fait.</li>
+<li>Le groupe <em>Obstacle Avoidance</em> détermine la précision de calcul pour les obstacles dynamiques. Plus les paramètres sont précis, moins le risque de collision est grand, mais plus le système consomme de ressources de calcul.</li>
+<li>Le groupe <em>Path finding</em> permet de configurer si l'agent peut changer de <em>navmesh</em> ou s'il y a certaines zones qui lui sont inaccessibles. Ce denier paramètre est davantage exploré dans la configuration de la surface.</li>
 </ol>
 <h3 id="configuration-dun-type-dagent">Configuration d'un type d'agent<a class="headerlink" href="#configuration-dun-type-dagent" title="Permanent link">&para;</a></h3>
 <p>Un type d'agent est une famille d'objet qui se déplace de la même façon, par exemple un humanoïde. Même si certains personnages sont plus grands ou plus petits, ils utiliseront tous le même agent comme ces différences de grandeur ont peu d'impact sur le jeu. </p>
@@ -3381,15 +3414,15 @@
 </figcaption>
 </figure>
 <ol>
-<li><em><strong>Agent Type</strong></em> : Le type d'agent pour lequel la surface est générée</li>
-<li><em><strong>Default Area</strong></em> : Le type de surface par défaut pour le déplacement</li>
-<li><em><strong>Generate Link</strong></em> : Est-ce que les liens vers d'autres surfaces doivent être générés</li>
-<li><em><strong>Use Geometry</strong></em> : Détermine la façon dont la surface est déterminée. La valeur <strong>Render Meshes</strong> utilise l'information des <em>mesh</em>, indépendamment de leur contribution à la physique du jeu. <strong>Physics Collider</strong> utilise seulement les boîtes à collision physique des objets pour déterminer ce qui est une surface. Un <em>mesh</em> sans <em>collider</em> est ignoré.</li>
-<li><em><strong>Object collection</strong></em> : Détermine quels objets sont inclus dans cette surface, soit selon la disposition de la scène (hiérarchie) ou le <em>layer</em>.</li>
+<li><strong>Agent Type</strong> : Le type d'agent pour lequel la surface est générée</li>
+<li><strong>Default Area</strong> : Le type de surface par défaut pour le déplacement</li>
+<li><strong>Generate Link</strong> : Est-ce que les liens vers d'autres surfaces doivent être générés</li>
+<li><strong>Use Geometry</strong> : Détermine la façon dont la surface est déterminée. La valeur <strong>Render Meshes</strong> utilise l'information des <em>mesh</em>, indépendamment de leur contribution à la physique du jeu. <strong>Physics Collider</strong> utilise seulement les boîtes à collision physique des objets pour déterminer ce qui est une surface. Un <em>mesh</em> sans <em>collider</em> est ignoré.</li>
+<li><strong>Object collection</strong> : Détermine quels objets sont inclus dans cette surface, soit selon la disposition de la scène (hiérarchie) ou le <em>layer</em>.</li>
 </ol>
 <p>Une fois la surface configurée, il faut appuyer sur <strong>Bake</strong> pour générer la surface. On peut faire cette opération dans le code, mais il est long de modifier une surface, donc on évite généralement de le faire pendant l'exécution du jeu.</p>
 <h2 id="gestion-dun-agent">Gestion d'un agent<a class="headerlink" href="#gestion-dun-agent" title="Permanent link">&para;</a></h2>
-<p>Pour utiliser un agent, son <em>game object</em> doit être placé près de la surface. Si l'objet commence trop loin, Unity génère un message d'erreur. Dans le code, on peut effectuer certaines opérations pour gérer un agent.</p>
+<p>Pour utiliser un agent, son <code>Game object</code> doit être placé près de la surface. Si l'objet commence trop loin, Unity génère un message d'erreur. Dans le code, on peut effectuer certaines opérations pour gérer un agent.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Gestion d&#x27;un agent</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>

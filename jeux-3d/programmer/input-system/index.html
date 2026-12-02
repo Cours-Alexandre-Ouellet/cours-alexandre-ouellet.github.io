@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://github.com/Cours-Alexandre-Ouellet/jeux-3d/programmer/input-system/">
       
       
-        <link rel="prev" href="../package-manager/">
+        <link rel="prev" href="../concepts-base-unity/">
       
       
         <link rel="next" href="../collisions/">
@@ -324,6 +324,8 @@
   
     
       
+      
+        
       
         
       
@@ -1083,6 +1085,8 @@
       
         
       
+        
+      
     
     
     
@@ -1201,6 +1205,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1427,12 +1458,12 @@
   <a href="#lire-des-actions-dans-les-scripts" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Lire des actions dans les scripts
+        Lire des <code>Actions</code> dans les scripts
       </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Lire des actions dans les scripts">
+    <nav class="md-nav" aria-label="Lire des Actions dans les scripts">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1555,7 +1586,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../raycast/" class="md-nav__link">
+      <a href="../raycast.md" class="md-nav__link">
         
   
   
@@ -3057,7 +3088,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajouter-son.md" class="md-nav__link">
+      <a href="../../abc/ajouter-son/" class="md-nav__link">
         
   
   
@@ -3084,7 +3115,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajuster-eclairage.md" class="md-nav__link">
+      <a href="../../abc/ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3246,6 +3277,8 @@
       
         
       
+        
+      
     
     
     
@@ -3391,23 +3424,23 @@
   <h1>Gérer les contrôles et les déplacements avec le InputSystem</h1>
 
 <p>L'interaction avec les entrées utilisateurs est une composante importante de l'expérience de jeu. Contrairement à d'autres systèmes, les jeux et les simulations demandent souvent d'interagir avec les composantes directement dans le monde du jeu, ou avec des touches du clavier. Les objets qui gèrent la réception des contrôles sont nombreux et il peut devenir ardu de suivre lequel des objets gère quel contrôle.</p>
-<p>Unity permet de gérer les contrôles dans chaque objet qui a besoin d'en lire l'information, avec la classe statique <code class="language-c# highlight"><span class="n">Input</span></code>. Cette méthode longuement utilisée est de plus en plus remplacée par le «&nbsp;nouveau&nbsp;» <strong>InputSystem</strong> dans Unity. Bien qu'il existe depuis longtemps, il a longtemps un composant séparé, parfois difficile à intégrer, alors que dans les dernières versions il devient mieux intégré. </p>
-<p>L'utilisation du <strong>InputSystem</strong> permet aussi de gérer les contrôles des diverses plateformes et contrôleurs (manettes) à cet endroit, plutôt que cette gestion soit effectuée dans le code. </p>
+<p>Unity permet de gérer les contrôles dans chaque objet qui a besoin d'en lire l'information, avec la classe statique <code class="language-c# highlight"><span class="n">Input</span></code>. Cette méthode longuement utilisée est de plus en plus remplacée par le «&nbsp;nouveau&nbsp;» <code>InputSystem</code> dans Unity. Bien qu'il existe depuis longtemps, il a longtemps un composant séparé, parfois difficile à intégrer, alors que dans les dernières versions il devient mieux intégré. </p>
+<p>L'utilisation du <code>InputSystem</code> permet aussi de gérer les contrôles des diverses plateformes et contrôleurs (manettes) à cet endroit, plutôt que cette gestion soit effectuée dans le code. </p>
 <h2 id="le-fonctionnement-du-inputsystem">Le fonctionnement du InputSystem<a class="headerlink" href="#le-fonctionnement-du-inputsystem" title="Permanent link">&para;</a></h2>
 <div class="admonition info">
 <p class="admonition-title">Installation</p>
-<p>Dans Unity 6, le <strong>InputSystem</strong> est installé d'office. Sinon, il faut l'installer en utilisant le gestionnaire de package et trouver dans le <em>UnityRegistry</em> le package nommé <em>InputSystem</em>.</p>
+<p>Depuis Unity 6, le <code>InputSystem</code> est installé d'office. Sinon, il faut l'installer en utilisant le gestionnaire de package et trouver dans le <em>UnityRegistry</em> le package nommé <code>InputSystem</code>.</p>
 </div>
 <p>La gestion des entrées demande la création d'un asset de type <code class="language-c# highlight"><span class="n">Input</span><span class="w"> </span><span class="n">Action</span></code> qui définit les relations entre les actions et les touches permettant de réaliser ces actions. Ensuite, un <code class="language-c# highlight"><span class="n">GameObject</span></code> avec un composant <code class="language-c# highlight"><span class="n">Player</span><span class="w"> </span><span class="n">Input</span></code> sert à lier les actions à des objets du jeu. Il devrait y avoir qu'un <code class="language-c# highlight"><span class="n">Player</span><span class="w"> </span><span class="n">Input</span></code>par scène, en cas de multijoueur (avec écran séparé), il faut utiliser le composant <code class="language-c# highlight"><span class="n">Player</span><span class="w"> </span><span class="n">Input</span><span class="w"> </span><span class="n">Manager</span></code>.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/ajouter_input_action.png"><img alt="Creation d'un nouvel asset pour l'Input Action" src="../images/ajouter_input_action.png" /></a></p>
 <figcaption>
-<p>Creation d'un nouvel asset pour l'<em>Input Action</em></p>
+<p>Creation d'un nouvel asset pour l'<code>Input Action</code></p>
 </figcaption>
 </figure>
 <h2 id="configurer-une-action">Configurer une action<a class="headerlink" href="#configurer-une-action" title="Permanent link">&para;</a></h2>
 <p>Dans la vue de l'asset <code class="language-c# highlight"><span class="n">Input</span><span class="w"> </span><span class="n">Action</span></code>, on peut configurer les actions. Un <code class="language-c# highlight"><span class="n">Input</span><span class="w"> </span><span class="n">Action</span></code> est composé de <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Maps</span></code> qui sont des groupes de <code class="language-c# highlight"><span class="n">Action</span></code>. Chacun des <code class="language-c# highlight"><span class="n">Action</span></code> comporte des <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Properties</span></code> et des <code class="language-c# highlight"><span class="n">Binding</span></code> vers les contrôles. Chaque <code class="language-c# highlight"><span class="n">Binding</span></code> devrait faire référence à une action différente à l'intérieur de son groupe. Par exemple, la touche «&nbsp;A&nbsp;» devrait être liée à au plus une <code class="language-c# highlight"><span class="n">Action</span></code> dans chacune des <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Maps</span></code>.</p>
-<p>Par défaut, deux <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Maps</span></code> sont créés, l'une appelée <code class="language-c# highlight"><span class="n">Player</span></code> qui permet la gestion des actions de la personne qui joue au jeu (déplacement, interagir avec des objets, déplacer la souris...) et une appelée <code class="language-c# highlight"><span class="n">UI</span></code> qui gère l'interface utilisateur.</p>
+<p>Par défaut, deux <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Maps</span></code> sont créés, l'une appelée <em>Player</em> qui permet la gestion des actions de la personne qui joue au jeu (déplacement, interagir avec des objets, déplacer la souris...) et une appelée <em>UI</em> qui gère l'interface utilisateur.</p>
 <div class="admonition warning">
 <p class="admonition-title">`#!c# UI Action Map</p>
 <p>L'<code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Map</span></code> de l'interface (<code class="language-c# highlight"><span class="n">UI</span></code>) est configurée pour s'intégrer avec les composantes d'interface de Unity. De plus, le basculement <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Maps</span></code> se fait automatiquement dans ce contexte. Il est donc fortement suggéré ne pas modifier les comportements de cet <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Map</span></code>.</p>
@@ -3420,7 +3453,7 @@
 </figure>
 <p>On remarque dans cette capture d'écran :</p>
 <ol>
-<li>Les <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Maps</span></code>. Dans la capture celle du <code class="language-c# highlight"><span class="n">Player</span></code> (valeurs par défaut) est sélectionnée.</li>
+<li>Les <code class="language-c# highlight"><span class="n">Action</span><span class="w"> </span><span class="n">Maps</span></code>. Dans la capture celle du <em>Player</em> (valeurs par défaut) est sélectionnée.</li>
 <li>Les <code class="language-c# highlight"><span class="n">Actions</span></code> sont présentées dans le centre de la fenêtre. En développant l'action on affiche ses <code class="language-c# highlight"><span class="n">Bindings</span></code>. L'<code class="language-c# highlight"><span class="n">Action</span></code> en (2) lie une entrée sur deux axes, en raison de l'icône de cercle à côté</li>
 <li>Les <code class="language-c# highlight"><span class="n">Bindings</span></code> pour chacun des contrôleurs possibles. Il n'est pas nécessaire de définir plusieurs contrôleurs dans le cadre du cours, seulement le clavier et la souris.</li>
 <li>Une <code class="language-c# highlight"><span class="n">Action</span></code> de type bouton pressé, avec l'icône adéquate.</li>
@@ -3438,7 +3471,7 @@
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/binding_parameter.png"><img alt="Ajout d'un parametre de binding avec les contrôles." src="../images/binding_parameter.png" /></a></p>
 <figcaption>
-<p>Ajout d'un parametre de <em>binding</em> avec les contrôles.</p>
+<p>Ajout d'un parametre de <code>binding</code> avec les contrôles.</p>
 </figcaption>
 </figure>
 <ol>
@@ -3461,11 +3494,11 @@
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/binding_annuler.png"><img alt="Création du binding annulé qui utilise les modificateurs" src="../images/binding_annuler.png" /></a></p>
 <figcaption>
-<p>Création du <em>binding</em> annulé qui utilise les modificateurs</p>
+<p>Création du  <code>binding</code> annulé qui utilise les modificateurs</p>
 </figcaption>
 </figure>
 <div class="admonition warning">
-<p class="admonition-title">Actions multiples avec le même Binding</p>
+<p class="admonition-title">Actions multiples avec le même <code>Binding</code></p>
 <p>Attention, si une <code class="language-c# highlight"><span class="n">Action</span></code> est lié à une touche et une autre <code class="language-c# highlight"><span class="n">Action</span></code> est liée à la touche avec un modifier, les deux <code class="language-c# highlight"><span class="n">Action</span></code> sont lancées.</p>
 </div>
 <h2 id="action-de-valeur">Action de valeur<a class="headerlink" href="#action-de-valeur" title="Permanent link">&para;</a></h2>
@@ -3487,21 +3520,21 @@
 <p>Utilisation des contrôles pour les 4 directions</p>
 </figcaption>
 </figure>
-<h2 id="lire-des-actions-dans-les-scripts">Lire des actions dans les scripts<a class="headerlink" href="#lire-des-actions-dans-les-scripts" title="Permanent link">&para;</a></h2>
+<h2 id="lire-des-actions-dans-les-scripts">Lire des <code>Actions</code> dans les scripts<a class="headerlink" href="#lire-des-actions-dans-les-scripts" title="Permanent link">&para;</a></h2>
 <p>Une fois les actions configurées, il faut lier l'<em>asset</em> des <code class="language-c# highlight"><span class="n">InputActions</span></code> avec le jeu. Pour ce faire, on utilise un composant <code class="language-c# highlight"><span class="n">PlayerInput</span></code> que l'on ajoute normalement à un <code class="language-c# highlight"><span class="n">GameObject</span></code> vide.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/player-input.png"><img alt="Configuration du composant Player Input pour lier les contrôles au jeu." src="../images/player-input.png" width="400" /></a></p>
 <figcaption>
-<p>Configuration du composant <em>Player Input</em> pour lier les contrôles au jeu.</p>
+<p>Configuration du composant <code>Player Input</code> pour lier les contrôles au jeu.</p>
 </figcaption>
 </figure>
 <ol>
-<li><em><strong>Actions</strong></em> : L'<em>asset</em> des <code class="language-c# highlight"><span class="n">InputActions</span></code> qui définit les des <code class="language-c# highlight"><span class="n">actions</span></code> possibles du jeu;</li>
-<li><strong>Paramètres par défaut</strong> : l'entrée par défaut lorsque le jeu est lancé;</li>
-<li><em><strong>UI Input Module</strong></em> : le module de gestionnaire d'événements (le <em>game object EventSystem</em>). Il est généralement créé automatiquement lorsqu'on crée le permier <code class="language-c# highlight"><span class="n">Canvas</span></code> du jeu et devrait se lier automatiquement si le <code class="language-c# highlight"><span class="n">PlayerInput</span></code> est déjà en place;</li>
-<li><em><strong>Behaviour</strong></em> : le comportement pour envoyer les messages vers les autres <code class="language-c# highlight"><span class="n">GameObject</span></code>. Les différents comportement sont détaillés ci-dessous.;</li>
-<li><em><strong>Events</strong></em> : les gestionnaires d'événements pour les <code class="language-c# highlight"><span class="n">ActionMaps</span></code>. Peut varier selon le type de <em>behaviour</em> sélectionné;</li>
-<li>*<em>Événements de gestion des contrôles</em> : liste d'événement universels comme la perte d'un dispositif d'entrée ou un changement de contrôleur (ex. passage du clavier à un manette).</li>
+<li><em>Actions</em> : L'<em>asset</em> des <code class="language-c# highlight"><span class="n">InputActions</span></code> qui définit les des <code class="language-c# highlight"><span class="n">Actions</span></code> possibles du jeu;</li>
+<li><em>Paramètres par défaut</em> : l'entrée par défaut lorsque le jeu est lancé;</li>
+<li><em>UI Input Module</em> : le module de gestionnaire d'événements (le <em>game object EventSystem</em>). Il est généralement créé automatiquement lorsqu'on crée le permier <code class="language-c# highlight"><span class="n">Canvas</span></code> du jeu et devrait se lier automatiquement si le <code class="language-c# highlight"><span class="n">PlayerInput</span></code> est déjà en place;</li>
+<li><em>Behaviour</em> : le comportement pour envoyer les messages vers les autres <code class="language-c# highlight"><span class="n">GameObject</span></code>. Les différents comportement sont détaillés ci-dessous.;</li>
+<li><em>Events</em> : les gestionnaires d'événements pour les <code class="language-c# highlight"><span class="n">ActionMaps</span></code>. Peut varier selon le type de <em>behaviour</em> sélectionné;</li>
+<li>Événements de gestion des contrôles : liste d'événement universels comme la perte d'un dispositif d'entrée ou un changement de contrôleur (ex. passage du clavier à un manette).</li>
 </ol>
 <h3 id="les-comportements-behaviour">Les comportements (<em>behaviour</em>)<a class="headerlink" href="#les-comportements-behaviour" title="Permanent link">&para;</a></h3>
 <p><a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@1.14/manual/PlayerInput.html#notification-behaviors">4 comportements</a> pour la gestion des messages entre le <code class="language-c# highlight"><span class="n">InputSystem</span></code> et les <code class="language-c# highlight"><span class="n">GameObject</span></code> sont possibles :</p>
@@ -3531,7 +3564,7 @@
 <td style="text-align: left;"><em>Invoke Unity Events</em></td>
 <td style="text-align: left;">Invoque un événement sur n'importe quel <code class="language-c# highlight"><span class="n">GameObject</span></code> abonné avec le <em>wrapper</em>  <code class="language-c# highlight"><span class="n">UnityEvent</span></code></td>
 <td style="text-align: left;">Offre de la flexibilité dans la gestion des contrôles, permet l'assignation dans l'interface de <em>Unity</em></td>
-<td style="text-align: left;">L'appel des <em>UnityEvent</em> est lente, peut être plus difficile de trouver les récepteurs d'événement</td>
+<td style="text-align: left;">L'appel des  <code>UnityEvent</code> est lente, peut être plus difficile de trouver les récepteurs d'événement</td>
 </tr>
 <tr>
 <td style="text-align: left;"><em>Invoke C Sharp Events</em></td>
@@ -3549,9 +3582,9 @@
 <h4 id="les-trois-invocations-de-levenement">Les trois invocations de l'événement<a class="headerlink" href="#les-trois-invocations-de-levenement" title="Permanent link">&para;</a></h4>
 <p>Une <code class="language-c# highlight"><span class="n">InputAction</span></code> sera évoquée trois fois à chaque fois que le contrôle associé est utilisé :</p>
 <ul>
-<li><em>started</em> : lorsque l'interaction avec le contrôle commence (on commence à appuyer sur la touche)</li>
-<li><em>performed</em> : lorsque l'interaction avec le contrôle se complète (par exemple, si on configure l'événement pour qu'on doive appuyer sur la touche 0.2 secondes). Il peut être en même temps que <em>started</em> pour les contrôles instannés</li>
-<li><em>canceled</em> : lorsque l'interaction avec le contrôle se termine (on relâche la touche)</li>
+<li><code>started</code> : lorsque l'interaction avec le contrôle commence (on commence à appuyer sur la touche)</li>
+<li><code>performed</code> : lorsque l'interaction avec le contrôle se complète (par exemple, si on configure l'événement pour qu'on doive appuyer sur la touche 0.2 secondes). Il peut être en même temps que <code>started</code> pour les contrôles instannés</li>
+<li>`canceled : lorsque l'interaction avec le contrôle se termine (on relâche la touche)</li>
 </ul>
 <div class="admonition error">
 <p class="admonition-title">Erreur fréquente</p>
@@ -3579,7 +3612,7 @@
 </span></code></pre></div></td></tr></table></div>
 <p>Si on utilise <em>Broadcast Messages</em>, alors le script <code>Personnage</code> peut être attaché à un  <code class="language-c# highlight"><span class="n">GameObject</span></code> enfant de celui qui a le  <code class="language-c# highlight"><span class="n">PlayerInput</span></code></p>
 <h4 id="gestion-avec-invoke-unity-events">Gestion avec <em>Invoke Unity Events</em><a class="headerlink" href="#gestion-avec-invoke-unity-events" title="Permanent link">&para;</a></h4>
-<p>Avec les <em>UnityEvent</em> on peut lier l'événement directement dans l'interface. Auquel cas, on utilise le contrôle tel qu'expliqué dans la section des <a href=".././evenements/#unityevent"><em>UnityEvent</em></a>. L'événement est lancé aux trois moments d'invocation. Le nom de la méthode qui gère l'événement n'a pas d'importance. </p>
+<p>Avec les <code>UnityEvent</code> on peut lier l'événement directement dans l'interface. Auquel cas, on utilise le contrôle tel qu'expliqué dans la section des <a href=".././evenements/#unityevent"><em>UnityEvent</em></a>. L'événement est lancé aux trois moments d'invocation. Le nom de la méthode qui gère l'événement n'a pas d'importance. </p>
 <p>Toutes les méthodes uitlisée pour gérer un événement peuvent accepter un seul paramètre de type <code class="language-c# highlight"><span class="n">CallbackContext</span></code>.</p>
 <p>Dans le contexte de l'exemple précédent, sous le bloc <em>player</em> dans le <code class="language-c# highlight"><span class="n">PlayerInput</span></code>, on trouverait l'événement <strong>Deplacement</strong> et l'on pourrait y ajouter un gestionnaire d'événement.</p>
 <figure>
@@ -3656,7 +3689,7 @@
 </span><span id="__span-1-32"><a id="__codelineno-1-32" name="__codelineno-1-32"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <h3 id="utilise-le-callbackcontext">Utilise le <code>CallbackContext</code><a class="headerlink" href="#utilise-le-callbackcontext" title="Permanent link">&para;</a></h3>
-<p>Le <code class="language-c# highlight"><span class="n">CallbackContext</span></code> permet d'obtenir des informations sur l'événement dans la méthode qui gère la réponse au contrôle. On peut connaître le moment du cycle d'invocation (<em>started</em>, <em>performed</em> ou <em>canceled</em>) avec les propritétés boolééennes du même nom de l'objet <code class="language-c# highlight"><span class="n">CallbackContext</span></code>. On peut obtenir les valeurs passés par le contrôles (dans un contrôle <code>axis</code> ou <code>vector2</code> par exemple) avec la méthode générique <code class="language-c# highlight"><span class="n">ReadValue</span></code>.</p>
+<p>Le <code class="language-c# highlight"><span class="n">CallbackContext</span></code> permet d'obtenir des informations sur l'événement dans la méthode qui gère la réponse au contrôle. On peut connaître le moment du cycle d'invocation ( <code>started</code>, <code>performed</code> ou <code>canceled</code>) avec les propritétés boolééennes du même nom de l'objet <code class="language-c# highlight"><span class="n">CallbackContext</span></code>. On peut obtenir les valeurs passés par le contrôles (dans un contrôle <code>axis</code> ou <code>vector2</code> par exemple) avec la méthode générique <code class="language-c# highlight"><span class="n">ReadValue</span></code>.</p>
 <div class="language-c# highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Personnage.cs</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
@@ -3739,7 +3772,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
         
           
-          <a href="../package-manager/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: Package Manager">
+          <a href="../concepts-base-unity/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: Concepts de base avec Unity">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
@@ -3749,7 +3782,7 @@
                 Précédent
               </span>
               <div class="md-ellipsis">
-                Package Manager
+                Concepts de base avec Unity
               </div>
             </div>
           </a>

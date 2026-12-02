@@ -331,6 +331,8 @@
       
         
       
+        
+      
     
     
     
@@ -1083,6 +1085,8 @@
       
         
       
+        
+      
     
     
     
@@ -1201,6 +1205,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1351,7 +1382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../raycast/" class="md-nav__link">
+      <a href="../raycast.md" class="md-nav__link">
         
   
   
@@ -1564,17 +1595,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#les-elements-de-linterface" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Les éléments de l'interface
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#les-textes-tmpro" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1615,6 +1635,28 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#importer-des-assets-dimages" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Importer des <em>assets</em> d'images
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-slicing-et-9-slicing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le slicing et 9-slicing
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#les-barres-de-progression" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1639,25 +1681,58 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#les-zones-de-defilement" class="md-nav__link">
+    <nav class="md-nav" aria-label="Les contrôles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#les-boutons" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Les zones de défilement
+        Les boutons
       </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Les zones de défilement">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
-  <a href="#gerer-les-evenements" class="md-nav__link">
+  <a href="#les-cases-a-cocher-et-les-boutons-radio" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Gérer les événements
+        Les cases à cocher et les boutons radio
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-boutons-a-glissiere" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Les boutons à glissière
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-deroulant" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Menu déroulant
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-zones-de-saisie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Les zones de saisie
       </span>
     </span>
   </a>
@@ -1666,17 +1741,6 @@
         
       </ul>
     </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#masquer-et-afficher-linterface" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Masquer et afficher l'interface
-      </span>
-    </span>
-  </a>
   
 </li>
       
@@ -3013,7 +3077,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajouter-son.md" class="md-nav__link">
+      <a href="../../abc/ajouter-son/" class="md-nav__link">
         
   
   
@@ -3040,7 +3104,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajuster-eclairage.md" class="md-nav__link">
+      <a href="../../abc/ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3202,6 +3266,8 @@
       
         
       
+        
+      
     
     
     
@@ -3343,7 +3409,7 @@
 
 <div class="course-summary">
   <strong>Résumé</strong>
-  <p>Panorama des éléments d&#x27;interface de Unity : textes, images, contrôles, événements et zones de défilement.</p>
+  <p>Présentation des éléments d&#x27;interface de Unity : textes, images, cases à cocher, boutons, boutons à glissière, menus déroulant et zones de saisie.</p>
 </div>
 <hr/>
 
@@ -3354,15 +3420,185 @@
 
   <h1>Éléments des interfaces utilisateurs</h1>
 
-<h2 id="les-elements-de-linterface">Les éléments de l'interface<a class="headerlink" href="#les-elements-de-linterface" title="Permanent link">&para;</a></h2>
+<p>Beaucoup des éléments de contrôles du jeu passent par son interface, comme les inventaires, les configurations, les cartes ... Cette page présente les contrôles et les principales configurations. Ce qui a trait à la création du Canvas, à l'organisation des interfaces et au positionnement des éléments est détaillé à la <a href=".././ui-positionner-elements/">page sur le positionnement des éléments</a>.</p>
 <h2 id="les-textes-tmpro">Les textes - TMPro<a class="headerlink" href="#les-textes-tmpro" title="Permanent link">&para;</a></h2>
+<p>Pour gérer les textes, il faut utiliser le <em>package</em> <code>TextMeshPro</code>. Il n'est pas nécessaire de l'installer, mais à la première utilisation, une fenêtre peut apparaître pour demander d'importer certains <em>assets</em> propres à <code>TextMeshPro</code>. Ce <em>package</em> permet de rendre des textes dans l'interface. Le composant natif de Unity donne souvent des textes flous et est aujourd'hui déprécié. </p>
+<p>Pour créer une étiquette de texte, il faut utiliser le composant <code>Text - TextMeshPro</code>. Ce composant comporte ces principaux attributs.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/textmeshpro.png"><img alt="Le composant TextMeshPro" lazy-loading="lazy-loading" src=".././images/textmeshpro.png" width="400" /></a></p>
+<figcaption>
+<p>Le composant <code>TextMeshPro</code></p>
+</figcaption>
+</figure>
+<ol>
+<li>Le texte à afficher, modifiable avec la propriété <code>text</code> dans le code.</li>
+<li>La police de caractères à utiliser.</li>
+<li>La mise en forme du texte (fonte, taille et couleur).</li>
+<li>Alignement horizontal et vertical du texte.</li>
+<li>Comportement pour gérer le débordement.</li>
+</ol>
+<p>En général mettre un texte est simple, sauf lorsque l'on souhaite internationaliser un jeu. Il faut tenir compte de cette contrainte au début du développement du projet.</p>
 <h3 id="importer-une-police-de-caracteres">Importer une police de caractères<a class="headerlink" href="#importer-une-police-de-caracteres" title="Permanent link">&para;</a></h3>
+<p>Pour utiliser une police de caractères personnalisée dans un jeu, il faut télécharger le fichier de police (généralement dans le format <em>.ttf</em> ou <em>.otf</em>) et l'ajouter dans le projet. Ensuite, en cliquant droit sur cette police, on crée un nouvel <em>Font Asset</em> de type <em>SDF</em>. On peut ensuite utiliser ce <em>Font Asset</em> pour accéder à la police.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/textmeshpro-fontasset.png"><img alt="Créer un Font Asset" lazy-loading="lazy-loading" src=".././images/textmeshpro-fontasset.png" width="600" /></a></p>
+<figcaption>
+<p>Créer un <em>Font Asset</em></p>
+</figcaption>
+</figure>
 <h2 id="les-images">Les images<a class="headerlink" href="#les-images" title="Permanent link">&para;</a></h2>
+<p>Pour bien structurer une interface et la rendre agréable, il est nécessaire d'inclure plusieurs images. Le composant <code>Image</code> permet de présenter une image dans l'interface.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/textmeshpro-fontasset.png"><img alt="Le composant Image" lazy-loading="lazy-loading" src=".././images/textmeshpro-fontasset.png" width="600" /></a></p>
+<figcaption>
+<p>Le composant <code>Image</code></p>
+</figcaption>
+</figure>
+<ol>
+<li>Indique la source de l'image et doit être un <em>asset</em> d'image. Il est présenté <a href="#importer-des-assets-dimages">plus loin</a> comment créer ces <em>assets</em>.</li>
+<li>La couleur permet de recolorer l'image. Ce champ est particulièrement utile pour colorer une image complètement blanche.</li>
+<li><em>Raycast target</em> assure que l'on peut cliquer sur l'image. Si cette case est décochée, alors l'image ne peut être cliquée. Le <em>Raycast Padding</em> ajuste la zone cliquable.</li>
+<li><em>Image Type</em> indique le type d'image présentée :<ul>
+<li><em>Simple</em> : une seule image est présentée</li>
+<li><em>Sliced</em> : une image avec un <a href="#le-slicing-et-9-slicing">9-slicing</a> configurée est présentée</li>
+<li><em>Tiled</em> : une image qui peut être répétée pour former un motif</li>
+<li><em>Filled</em> : une image qui peut être remplie d'une couleur. Cette valeur est nécessaire pour créer une <a href="#les-barres-de-progression">barre de progression</a>.</li>
+</ul>
+</li>
+<li><em>Preserve Aspect</em> : assure que l'image conserve son aspect (rapport hauteur et largeur) même si le <code>game object</code> n'a pas ce même ratio. L'image n'occupera pas la totalité du <code>game object</code>.</li>
+</ol>
+<h3 id="importer-des-assets-dimages">Importer des <em>assets</em> d'images<a class="headerlink" href="#importer-des-assets-dimages" title="Permanent link">&para;</a></h3>
+<p>Pour importer une image, il faut simplement la glisser-déposer dans Unity. De base, Unity supporte les images des types <em>.png</em>, <em>.jpg</em> et <em>.bmp</em>. Les images peuvent servir plusieurs utilités dans un jeu (par exemple une texture), il faut donc configurer l'importation pour que Unity interprète notre image comme telle. Lorsqu'on clique sur le fichier d'image, l'<em>inspector</em> affiche les paramètres d'importation.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/importer-image-1.png"><img alt="L'inspecteur pour importer une image" lazy-loading="lazy-loading" src=".././images/importer-image-1.png" width="400" /></a></p>
+<figcaption>
+<p>L'<em>inspector</em> pour importer une image</p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Texture Type</em> permet d'indiquer l'usage de l'image. Pour l'interface, il faut toujours sélectionner *Sprite (2D and UI).</li>
+<li><em>Sprite Mode</em> permet de déterminer ce que contient l'image :<ul>
+<li><em>Single</em> : l'image contient un seul élément</li>
+<li><em>Multiple</em> : l'image contient plusieurs sous-image (<em>sprite sheet</em>) et on doit appliquer un <a href="#le-slicing-et-9-slicing">slicing</a>.</li>
+<li><em>Polygon</em> : permet de modifier la forme de l'image pour obtenir une forme différente d'un carré.</li>
+</ul>
+</li>
+<li><em>Install 2D Sprinte Package</em> ou <em>Open Sprite Editor</em> : permet d'installer le <em>package</em> pour le <em>slicing</em> ou d'accéder à l'interface de <a href="#le-slicing-et-9-slicing"><em>slicing</em></a>.</li>
+<li><em>Apply</em> applique les modifications, car contrairement aux autres <em>inspectors</em>, la sauvegarde n'est pas faire à la modification. Appliquer les modifications réimporte l'<em>asset</em> avec les nouveaux paramètres.  </li>
+</ol>
+<h3 id="le-slicing-et-9-slicing">Le slicing et 9-slicing<a class="headerlink" href="#le-slicing-et-9-slicing" title="Permanent link">&para;</a></h3>
+<p>Le <em>slicing</em> et <em>9-slicing</em> utilisent la même interface, mais agissent différemment :</p>
+<ul>
+<li>Le <em>slicing</em> permet de séparer une image en plusieurs petites images. Chacune d'elles pourra être référencée par la suite. Cela limite la quantité d'images à importer, en important une seule image de grande taille, puis en la subdivisant.</li>
+<li>Le <em>9-slicing</em> permet de définir ou une seule image sera déformée, en protégeant les coins, par exemple. On l'utilise dans les interfaces pour pouvoir déformer un fond (comme le fond d'une fenêtre) pour assurer que seul le centre est étiré et non les contours.</li>
+</ul>
+<p><em>À venir : vidéo sur le fonctionnement de ces composants</em></p>
 <h3 id="les-barres-de-progression">Les barres de progression<a class="headerlink" href="#les-barres-de-progression" title="Permanent link">&para;</a></h3>
+<p>Pour faire une barre de progression, une des techniques consiste à utiliser une image en mode <em>filled</em>. Cela permet de définir comment l'image se remplit et quel pourcentage de celle-ci est rempli. Ce pourcentage peut être modifié par un script pour obtenir l'effet graduel de remplissage.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/image-barre-progression.png"><img alt="Le composant d'image avec le mode filled" lazy-loading="lazy-loading" src=".././images/image-barre-progression.png" width="400" /></a></p>
+<figcaption>
+<p>Le composant d'<code>Image</code> avec le mode <em>filled</em></p>
+</figcaption>
+</figure>
+<p>Le paramètre <em>Fill Amount</em> détermine quelle proportion de l'image est remplie. Le paramètre <em>Fill Method</em> permet de définir comment l'image se remplit et les autres paramètres configurent le remplissage; ils changent selon la valeur de <em>Fill Method</em>.</p>
+<div class="admonition tips">
+<p class="admonition-title">Créer une barre de progression</p>
+<p>Pour obtenir une barre de progression de bonne qualité, on suppose deux images de même taille. L'image sur le dessus sera celle qui est <em>filled</em>. On peut ajuster un <em>padding</em> de la barre pour bien voir le fond de celle-ci.</p>
+</div>
 <h2 id="les-controles">Les contrôles<a class="headerlink" href="#les-controles" title="Permanent link">&para;</a></h2>
-<h2 id="les-zones-de-defilement">Les zones de défilement<a class="headerlink" href="#les-zones-de-defilement" title="Permanent link">&para;</a></h2>
-<h3 id="gerer-les-evenements">Gérer les événements<a class="headerlink" href="#gerer-les-evenements" title="Permanent link">&para;</a></h3>
-<h2 id="masquer-et-afficher-linterface">Masquer et afficher l'interface<a class="headerlink" href="#masquer-et-afficher-linterface" title="Permanent link">&para;</a></h2>
+<p>Les contrôles reçoivent des informations de l'interface et peuvent les transmettre avec un script au reste du jeu. Les contrôles utilisent le mécanisme de <a href=".././evenements/"><code>UnityEvent</code></a> pour le faire. </p>
+<h3 id="les-boutons">Les boutons<a class="headerlink" href="#les-boutons" title="Permanent link">&para;</a></h3>
+<p>Un bouton permet de simplement cliquer sur un élément de l'interface et générer l'événement <code>OnClick</code> sans paramètre. Un bouton possède généralement des composants enfants de texte ou d'image pour afficher son contenu, comme l'image du bouton et sa zone.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/composant-button.png"><img alt="Le composant Button" lazy-loading="lazy-loading" src=".././images/composant-button.png" width="400" /></a></p>
+<figcaption>
+<p>Le composant <code>Button</code></p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Interactable</em> permet de rendre un bouton cliquable ou non</li>
+<li><em>Transition</em> détermine la réaction au clic. Par défaut, la couleur du bouton change pour lui donner un aspect plus foncé lorsqu'il est cliqué. On peut aussi changer l'image ou jouer des animations.</li>
+<li>Ajoute des observateurs à l'événement <code>OnClick</code></li>
+</ol>
+<h3 id="les-cases-a-cocher-et-les-boutons-radio">Les cases à cocher et les boutons radio<a class="headerlink" href="#les-cases-a-cocher-et-les-boutons-radio" title="Permanent link">&para;</a></h3>
+<p>Les cases à coucher et les boutons radio utilisent le même composant, le composant <code>Toggle</code> qui représente un contrôle qui peut avoir deux états : actif ou non. La différence entre les deux est la forme de la zone à activer, la forme de la marque et la présence du composant <code>ToggleGroup</code>. Lorsqu'on crée un <code>Toggle</code>, cela ajoute un enfant <strong>Background</strong> qui affiche la case et un enfant <strong>Checkmark</strong> qui affiche la marque dans l'interface si la case est activée. Un autre enfant, <strong>Label</strong> contient une étiquette qui accompagne le <code>Toggle</code>.</p>
+<p>Ce composant lance un événement <code>OnValueChanged</code> avec un paramètre, un booléen qui indique <code class="language-c# highlight"><span class="k">true</span></code> si la case est active, <code class="language-c# highlight"><span class="k">false</span></code> sinon. </p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/composant-toggle.png"><img alt="Le composant Toggle" lazy-loading="lazy-loading" src=".././images/composant-toggle.png" width="400" /></a></p>
+<figcaption>
+<p>Le composant <code>Toggle</code></p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Interactable</em> permet de rendre la case cliquable ou non</li>
+<li><em>Transition</em> détermine la réaction au clic. Par défaut, la couleur de la case change pour lui donner un aspect plus foncé lorsqu'elle est cliquée. On peut aussi changer l'image ou jouer des animations.</li>
+<li><em>Is On</em> indique si par défaut la case est active</li>
+<li><em>Graphic</em> refère à l'objet qui est affiché comme marque lorsque la case est active </li>
+<li><em>Group</em> réfère à un composant <code>ToggleGroup</code> qui assure qu'une seule case peut être activée à la fois. On l'utilise pour les boutons radio et on le laisse vide pour les cases à cocher. C'est dans le composant <code>ToggleGroup</code> qu'on pourra forcer au moins une case à être active en tout temps.</li>
+<li>Ajoute des observateurs à l'événement <code>OnValueChanged</code>. Seules les méthodes qui n’acceptent aucun paramètre ou un booléen sont accessibles. Les méthodes qui acceptent un booléen seront affichées dans le haut de la liste, sous le titre <em>dynamic</em>, indiquant que la valeur de la case à cocher est passée automatiquement en paramètre de la méthode.</li>
+</ol>
+<h3 id="les-boutons-a-glissiere">Les boutons à glissière<a class="headerlink" href="#les-boutons-a-glissiere" title="Permanent link">&para;</a></h3>
+<p>Les boutons à glissière sont gérés par le composant <code>Slider</code> qui permet de régler une valeur sur un intervalle. Les valeurs peuvent être continues ou entières. Lorsque la valeur est modifiée, l'événement <code>OnValueChanged</code> avec un <code class="language-c# highlight"><span class="kt">float</span></code> (ou <code class="language-c# highlight"><span class="n">Single</span></code>) est lancé. La valeur (toujours sous forme de <code class="language-c# highlight"><span class="kt">float</span></code>) est passée en paramètre.</p>
+<p>Le composant possède plusieurs enfants pour gérer la zone remplissable, la barre de remplissage et la poignée de contrôle. Pour changer l'affichage, il faut modifier les composants <code>Image</code> de ces composants enfants.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/composant-slider.png"><img alt="Le composant Slider" lazy-loading="lazy-loading" src=".././images/composant-slider.png" width="400" /></a></p>
+<figcaption>
+<p>Le composant <code>Slider</code></p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Interactable</em> permet de rendre le bouton utilisable ou non</li>
+<li><em>Transition</em> détermine la réaction au clic. Par défaut, la couleur du bouton change pour lui donner un aspect plus foncé lorsqu'il est cliqué. On peut aussi changer l'image ou jouer des animations.</li>
+<li><em>Fill Rect</em> et <em>Handle Rect</em> indiquent quels objets agissent comme barre de remplissage et poignée de contrôle.</li>
+<li><em>Direction</em>, <em>Min Value</em>, <em>Max Value</em> et <em>Whole Numbers</em> configurent les valeurs qui peuvent être sélectionnées par le <code>Slider</code> et son comportement. </li>
+<li><em>Value</em> indique la valeur actuelle du <code>Slider</code></li>
+<li>Ajoute des observateurs à l'événement <code>OnValueChanged</code>. Seules les méthodes qui n’accepte aucun paramètre ou un <code class="language-c# highlight"><span class="kt">float</span></code> sont accessibles. Les méthodes qui acceptent un <code class="language-c# highlight"><span class="kt">float</span></code> seront affichées dans le haut de la liste, sous le titre <em>dynamic</em>, indiquant que la valeur du <code>Slider</code> est passée automatiquement en paramètre de la méthode.</li>
+</ol>
+<h3 id="menu-deroulant">Menu déroulant<a class="headerlink" href="#menu-deroulant" title="Permanent link">&para;</a></h3>
+<p>Pour gérer un menu déroulant, on utilise le composant <code>Dropdown</code> (<code>TMP_Dropdown</code>) qui gère la liste des valeurs et leur affichage. Lorsque l'élément sélectionné change', l'événement <code>OnValueChanged</code> avec un <code class="language-c# highlight"><span class="kt">int</span></code> (ou <code class="language-c# highlight"><span class="n">Int32</span></code>) est lancé. La valeur est passée en paramètre et correspond à l'indice (commençant à 0) de l'élément sélectionné.</p>
+<p>Lorsqu'on crée un objet avec ce composant, il y a des enfants de créés. Le <code>game object</code> <strong>Label</strong> contient l'étiquette de l'option présentée par défaut, <strong>Arrow</strong> gère la flèche et <strong>Template</strong> est le modèle d'objet utilisé lorsque le menu est ouvert.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/composant-dropdown.png"><img alt="Le composant Dropdown" lazy-loading="lazy-loading" src=".././images/composant-dropdown.png" width="400" /></a></p>
+<figcaption>
+<p>Le composant <code>Dropdown</code></p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Interactable</em> permet de rendre le menu déroulant utilisable ou non</li>
+<li><em>Transition</em> détermine la réaction au clic. Par défaut, la couleur du menu change pour lui donner un aspect plus foncé lorsqu'il est cliqué. On peut aussi changer l'image ou jouer des animations.</li>
+<li><em>Template</em> permet d'indiquer l'objet utilisé comme modèle pour créer les lignes du menu. Les autres champs contiennent les références vers divers composants graphiques utilisés pour l'affichage. </li>
+<li><em>Value</em> indique l'indice de l'élément sélectionné dans le menu</li>
+<li><em>Multi Select</em> permet de sélectionner plusieurs éléments en même temps dans le menu</li>
+<li><em>Options</em> contient la liste des valeurs dans le menu déroulant. Chaque élément peut avoir une image associée et une couleur </li>
+<li>Ajoute des observateurs à l'événement <code>OnValueChanged</code>. Seules les méthodes qui n’accepte aucun paramètres ou un <code class="language-c# highlight"><span class="kt">int</span></code> sont accessibles. Les méthodes qui acceptent un <code class="language-c# highlight"><span class="kt">int</span></code> seront affichées dans le haut de la liste, sous le titre <em>dynamic</em>, indiquant que la valeur de l'indice de l'élément est passée automatiquement en paramètre de la méthode. En cas de sélection multiple, ce champ prend la forme d'un masque.</li>
+</ol>
+<h3 id="les-zones-de-saisie">Les zones de saisie<a class="headerlink" href="#les-zones-de-saisie" title="Permanent link">&para;</a></h3>
+<p>Une zone de saisie <code>InputField</code> (<code>TMP_InputField</code>) permet de saisir un texte quelconque dans l'interface. Ce contrôle lance plusieurs événements, dont <em>OnValueChanged</em> lorsque de la valeur est modifiée et <em>OnEndEdit</em> quand l'édition de la zone est terminée.</p>
+<p>À la création, deux enfants sont ajoutés, soit le <em>Placeholder</em> qui contient le texte affiché par défaut dans la zone de saisie et <em>Text</em> qui sera le composant modifié par la saisie.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href=".././images/composant-inputfield.png"><img alt="Le composant InputField" lazy-loading="lazy-loading" src=".././images/composant-inputfield.png" width="400" /></a></p>
+<figcaption>
+<p>Le composant <code>InputField</code></p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Interactable</em> permet de rendre la zone utilisable ou non</li>
+<li><em>Transition</em> détermine la réaction au clic. Par défaut, la couleur de la zone change pour lui donner un aspect plus foncé lorsqu'il est cliqué. On peut aussi changer l'image ou jouer des animations.</li>
+<li><em>Text Viewport</em> et <em>Text Component</em> permet d'indiquer les objets utilisés pour afficher le texte saisi.</li>
+<li><em>Input Field Settings</em> indique les paramètres de mise en forme du texte saisi</li>
+<li><em>Control Settings</em> définit le comportement de la zone, comme l'utilisation de texte riche ou de rendre la zone en lecture seule.</li>
+<li>Ajoute des observateurs aux événements <code>OnValueChanged</code>, <code>OnEndEdit</code>, <code>OnSelect</code> et <code>OnDeselect</code>. Seules les méthodes qui accepte aucun paramètre ou un <code class="language-c# highlight"><span class="kt">string</span></code> sont accessibles. Les méthodes qui acceptent un <code class="language-c# highlight"><span class="kt">string</span></code> seront affichées dans le haut de la liste, sous le titre <em>dynamic</em>, indiquant que la valeur saisie est passée automatiquement en paramètre de la méthode. Les événements sont lancés dans les conditions suivantes : <ul>
+<li><code>OnValueChanged</code> lancé chaque fois que le contenu de la zone change </li>
+<li><code>OnEndEdit</code> lancé lorsque l'édition de la zone est terminée</li>
+<li><code>OnSelect</code> et <code>OnDeselect</code> lancé lorsque l'objet est sélectionné ou désélectionné. Ces événements sont gérés par le <code>EventSystem</code> et sont communs à tous les composants graphiques.</li>
+</ul>
+</li>
+</ol>
+<div class="admonition tips">
+<p class="admonition-title">Les contrôles TMP</p>
+<p>Pour certains contrôles, la version TMP (<em>Text Mesh Pro</em>) est celle présentée. Ces contrôles fonctionnement de façon semblable aux contrôles natifs, mais TMP offre plus de flexibilité. Le cas échéant, le nom de la classe TMP est affichée dans la description. </p>
+</div>
 
 
 

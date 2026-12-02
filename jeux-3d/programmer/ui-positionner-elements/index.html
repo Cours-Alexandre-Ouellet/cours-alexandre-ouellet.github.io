@@ -331,6 +331,8 @@
       
         
       
+        
+      
     
     
     
@@ -1083,6 +1085,8 @@
       
         
       
+        
+      
     
     
     
@@ -1201,6 +1205,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1351,7 +1382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../raycast/" class="md-nav__link">
+      <a href="../raycast.md" class="md-nav__link">
         
   
   
@@ -1594,12 +1625,12 @@
   <a href="#les-canvas" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Les canvas
+        Les <code>Canvas</code>
       </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Les canvas">
+    <nav class="md-nav" aria-label="Les Canvas">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1765,6 +1796,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zones-de-defilement" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Zones de défilement
+      </span>
+    </span>
+  </a>
   
 </li>
       
@@ -3074,7 +3116,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajouter-son.md" class="md-nav__link">
+      <a href="../../abc/ajouter-son/" class="md-nav__link">
         
   
   
@@ -3101,7 +3143,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajuster-eclairage.md" class="md-nav__link">
+      <a href="../../abc/ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3263,6 +3305,8 @@
       
         
       
+        
+      
     
     
     
@@ -3417,8 +3461,8 @@
 
 <p>L'intégration des interfaces dans Unity se fait à l'aide d'un ensemble distinct de <em>game objects</em> qui peuvent être positionnés dans un espace 2D. Ils possèdent des caractéristiques différentes et doivent habituellement être utilisés qu'au sein de la partie dédiée aux interfaces.</p>
 <p>Page de références de la documentation : <a href="https://docs.unity3d.com/Packages/com.unity.ugui@2.7/manual/index.html">Système uGUI</a>.</p>
-<h2 id="les-canvas">Les canvas<a class="headerlink" href="#les-canvas" title="Permanent link">&para;</a></h2>
-<p>Les <em>canvas</em> sont les éléments de base des interfaces. Ce sont eux qui contiennent tous les autres éléments qui peuvent s'afficher dans une interface. Lorsqu'on ajoute un <em>canvas</em> (menu <strong>UI (canvas) &gt; canvas</strong>), un <em>game object</em> avec trois composants est ajouté. Selon le mode du <em>canvas</em>, il peut se comporter comme un <em>game object</em> standard, avec un <em>transform</em> pour le positionner dans le monde ou avoir un composant <code>RectTransform</code> pour le positionner dans l'espace 2D de l'interface.</p>
+<h2 id="les-canvas">Les <code>Canvas</code><a class="headerlink" href="#les-canvas" title="Permanent link">&para;</a></h2>
+<p>Les <code>Canvas</code> sont les éléments de base des interfaces. Ce sont eux qui contiennent tous les autres éléments qui peuvent s'afficher dans une interface. Lorsqu'on ajoute un <code>Canvas</code> (menu <strong>UI (canvas) &gt; canvas</strong>), un <code>Game object</code> avec trois composants est ajouté. Selon le mode du <code>Canvas</code>, il peut se comporter comme un <code>Game object</code> standard, avec un <code>Transform</code> pour le positionner dans le monde ou avoir un composant <code>RectTransform</code> pour le positionner dans l'espace 2D de l'interface.</p>
 <h3 id="le-composant-canvas">Le composant Canvas<a class="headerlink" href="#le-composant-canvas" title="Permanent link">&para;</a></h3>
 <p>Plusieurs types de <code>Canvas</code> existent pour gérer différentes façons de présenter l'interface utilisateur.</p>
 <center>
@@ -3446,7 +3490,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><em>World Space</em></td>
-<td style="text-align: left;">Affiche le <em>canvas</em> dans le monde comme s'il s'agit d'un <em>game object</em> régulier.</td>
+<td style="text-align: left;">Affiche le <code>Canvas</code> dans le monde comme s'il s'agit d'un <code>Game object</code> régulier.</td>
 <td style="text-align: left;">Barre de vie, nom de personnage, bulle de dialogue...</td>
 <td style="text-align: left;"><em>Event camera</em> : quelle caméra doit gérer les événements sur le UI (comme un clic de la souris).</td>
 </tr>
@@ -3455,7 +3499,7 @@
 </center>
 <div class="admonition tip">
 <p class="admonition-title">Travailler avec plusieurs canvas</p>
-<p>Lorsqu'il y a plusieurs <em>canvas</em>, on peut choisir comment il se superpose avec les paramètres <em>Sort Order</em> (<em>Screen Space Overlay</em>), <em>Order in layer</em> (<em>Screen space - Camera</em>) et les <em>sorting layers</em> (<em>World Space</em>).</p>
+<p>Lorsqu'il y a plusieurs <code>Canvas</code>, on peut choisir comment il se superpose avec les paramètres <em>Sort Order</em> (<em>Screen Space Overlay</em>), <em>Order in layer</em> (<em>Screen space - Camera</em>) et les <em>sorting layers</em> (<em>World Space</em>).</p>
 </div>
 <h3 id="le-composant-canvasscaler">Le composant CanvasScaler<a class="headerlink" href="#le-composant-canvasscaler" title="Permanent link">&para;</a></h3>
 <p>Le composant <code>CanvasScaler</code> définit comment l'interface se redimensionne lorsqu'elle est présentée dans une résolution différente de celle dans laquelle elle a été conçue. Son paramètre <em>UI Scale Mode</em> permet de choisir comme l'interface est redimensionnée dans un changement de résolution,</p>
@@ -3490,9 +3534,9 @@
 <h3 id="le-composant-graphicraycaster">Le composant GraphicRaycaster<a class="headerlink" href="#le-composant-graphicraycaster" title="Permanent link">&para;</a></h3>
 <p>Le composant <code>GraphicRaycaster</code> permet à Unity de détecter quel élément de l'interface est cliqué. Il n'y a de configuration particulière. Toutefois, si vos clics de souris ne sont pas détectés, l'absence de ce composant est une cause d'erreur fréquente. </p>
 <h3 id="le-eventsystem">Le EventSystem<a class="headerlink" href="#le-eventsystem" title="Permanent link">&para;</a></h3>
-<p>Un autre <em>game object</em> appelée <em>EventSystem</em> est ajouté lorsque vous créez le premier <em>canvas</em>. Contrairement aux autres composants, il doit être présent qu'une seule fois dans le jeu. Il permet de faire le lien entre les contrôles de l'interface définis dans les <em>Actions Maps</em> et l'interface. Si vous utilisez des contrôles pour le focus ou des touches pour parcourir les différents contrôles, il est essentiel d'avoir ce composant. Il devrait se configurer automatiquement si vous n'avez pas modifié le <em>Action Map</em> UI.</p>
+<p>Un autre <code>Game object</code> appelée <em>EventSystem</em> est ajouté lorsque vous créez le premier <code>Canvas</code>. Contrairement aux autres composants, il doit être présent qu'une seule fois dans le jeu. Il permet de faire le lien entre les contrôles de l'interface définis dans les <em>Actions Maps</em> et l'interface. Si vous utilisez des contrôles pour le focus ou des touches pour parcourir les différents contrôles, il est essentiel d'avoir ce composant. Il devrait se configurer automatiquement si vous n'avez pas modifié le <code>Action Map</code> UI.</p>
 <h2 id="placer-un-element">Placer un élément<a class="headerlink" href="#placer-un-element" title="Permanent link">&para;</a></h2>
-<p>Le positionnement d'un élément se fait avec le composant <code>RectTransform</code> qui a des paramètres différents de celui d'un <code>Transform</code>. Si le <em>canvas</em> est en mode <em>Screen Space</em> les unités sont des pixels; en mode <em>World Space</em>, les unités sont des mètres.</p>
+<p>Le positionnement d'un élément se fait avec le composant <code>RectTransform</code> qui a des paramètres différents de celui d'un <code>Transform</code>. Si le <code>Canvas</code> est en mode <em>Screen Space</em> les unités sont des pixels; en mode <em>World Space</em>, les unités sont des mètres.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/rect-transform.png"><img alt="Le composant RectTransform" src="../images/rect-transform.png" width="300" /></a></p>
 <figcaption>
@@ -3632,6 +3676,7 @@
 </ul>
 <h4 id="ignorer-le-layout">Ignorer le layout<a class="headerlink" href="#ignorer-le-layout" title="Permanent link">&para;</a></h4>
 <p>Le composant <code>LayoutElement</code> comporte le paramètre <em>Ignore Layout</em> qui permet à un enfant d'ignorer complètement le layout dans lequel il est placé.</p>
+<h2 id="zones-de-defilement">Zones de défilement<a class="headerlink" href="#zones-de-defilement" title="Permanent link">&para;</a></h2>
 
 
 

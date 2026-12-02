@@ -331,6 +331,8 @@
       
         
       
+        
+      
     
     
     
@@ -1083,6 +1085,8 @@
       
         
       
+        
+      
     
     
     
@@ -1201,6 +1205,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1351,7 +1382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../raycast/" class="md-nav__link">
+      <a href="../raycast.md" class="md-nav__link">
         
   
   
@@ -3035,7 +3066,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajouter-son.md" class="md-nav__link">
+      <a href="../../abc/ajouter-son/" class="md-nav__link">
         
   
   
@@ -3062,7 +3093,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abc/ajuster-eclairage.md" class="md-nav__link">
+      <a href="../../abc/ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3224,6 +3255,8 @@
       
         
       
+        
+      
     
     
     
@@ -3377,7 +3410,7 @@
 <li><code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> : contient la logique pour sélectionner le <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code> à jouer. Permet de gérer les transitions entre les animations et aussi de mélanger plusieurs animations. Nous nous limiterons au cas le plus simple où chaque objet possède une unique logique d'animation qui s'applique à l'entièreté de l'objet.</li>
 </ul>
 <h2 id="animation-controller"><code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code><a class="headerlink" href="#animation-controller" title="Permanent link">&para;</a></h2>
-<p>L'<code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> définit la logique entre les animations en adoptant un modèle de <strong>machine à état</strong>. Dans ce modèle, chaque <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code> est un état et des règles (appelées <strong>transitions</strong>) permettent de passer d'un état à un autre. On peut créer un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> avec le menu contextuel dans l'onglet du <em>Project</em> et l'attacher au <code class="language-c# highlight"><span class="n">Game</span><span class="w"> </span><span class="n">Object</span></code> à animer. Le composant qui permet de lier un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> à un <code class="language-c# highlight"><span class="n">Game</span><span class="w"> </span><span class="n">Object</span></code> est un <code class="language-c# highlight"><span class="n">Animator</span></code>.</p>
+<p>L'<code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> définit la logique entre les animations en adoptant un modèle de <strong>machine à état</strong>. Dans ce modèle, chaque <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code> est un état et des règles (appelées <strong>transitions</strong>) permettent de passer d'un état à un autre. On peut créer un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> avec le menu contextuel dans l'onglet du <em>Project</em> et l'attacher au <code class="language-c# highlight"><span class="n">GameObject</span></code> à animer. Le composant qui permet de lier un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> à un <code class="language-c# highlight"><span class="n">GameObject</span></code> est un <code class="language-c# highlight"><span class="n">Animator</span></code>.</p>
 <p>La <a href="https://docs.unity3d.com/6000.2/Documentation/Manual/AnimationStateMachines.html">documentation complète est disponible sur le site de Unity</a>. Cette page présente un résumé des aspects de base des machines à états pour les animations.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/component_animator.png"><img alt="Le composant Animator attaché à un personnage" src="../images/component_animator.png" /></a></p>
@@ -3388,11 +3421,11 @@
 <p>On configure le comportement du <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> dans la fenêtre <code class="language-c# highlight"><span class="n">Animator</span></code> accessible dans le menu <code>Window &gt; Animations &gt; Animator</code>.</p>
 <h3 id="elements-du-composant-animator">Éléments du composant <code class="language-c# highlight"><span class="n">Animator</span></code><a class="headerlink" href="#elements-du-composant-animator" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>Controller</strong> : lien vers le <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> qui gère les animations de ce <code class="language-c# highlight"><span class="n">GameObject</span></code>.</li>
-<li><strong>Avatar</strong> : structure de squelette lors de l'animation d'un personnage. Généralement fourni avec le modèle.</li>
-<li><strong>Apply root motion</strong> : calcule les mouvements en positions relatives à la racine du <code class="language-c# highlight"><span class="n">GameObject</span></code>. Lorsque cette option est décochée, le mouvement se fait en position absolue.</li>
-<li><strong>Animate physics</strong> : met à jour la physique du jeu selon l'animation. Cette option ralentit les performances, on évite de l'utiliser lorsque ce n'est pas nécessaire.</li>
-<li><strong>Update mode</strong> : type de temps utilisé pour l'animation (<em>Normal</em> : suit l'écoulement du temps dans le jeu comme le <em>Update</em>, <em>Fixed</em>: suit l'écoulement du temps de la physique comme le <em>FixedUpdate</em>, <em>Unscaled time</em> : s'écoule avec le temps réel, donc même en pause l'animation est effectuée). </li>
+<li><em>Controller</em> : lien vers le <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code> qui gère les animations de ce <code class="language-c# highlight"><span class="n">GameObject</span></code>.</li>
+<li><em>Avatar</em> : structure de squelette lors de l'animation d'un personnage. Généralement fourni avec le modèle.</li>
+<li><em>Apply root motion</em> : calcule les mouvements en positions relatives à la racine du <code class="language-c# highlight"><span class="n">GameObject</span></code>. Lorsque cette option est décochée, le mouvement se fait en position absolue.</li>
+<li><em>Animate physics</em> : met à jour la physique du jeu selon l'animation. Cette option ralentit les performances, on évite de l'utiliser lorsque ce n'est pas nécessaire.</li>
+<li><em>Update mode</em> : type de temps utilisé pour l'animation (<em>Normal</em> : suit l'écoulement du temps dans le jeu comme le <code>Update</code>, <em>Fixed</em>: suit l'écoulement du temps de la physique comme le <code>FixedUpdate</code>, <em>Unscaled time</em> : s'écoule avec le temps réel, donc même en pause l'animation est effectuée). </li>
 </ul>
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/fenetre%20animator.png"><img alt="La fenêtre Animator du contrôleur d'animation d'un personnage" src="../images/fenetre%20animator.png" /></a></p>
@@ -3401,9 +3434,9 @@
 </figcaption>
 </figure>
 <ol>
-<li><em><strong>Parameters</strong></em> : permet d'ajouter et de supprimer des paramètres pour contrôler les animations;</li>
-<li><strong>États et transition</strong> : vu des états (chaque état est un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code>) et des transitions (règle pour changer d'état);</li>
-<li><strong>Inspecteur</strong> : affiche les paramètres des états et des transitions; </li>
+<li><em>Parameters</em> : permet d'ajouter et de supprimer des paramètres pour contrôler les animations;</li>
+<li>États et transition : vu des états (chaque état est un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code>) et des transitions (règle pour changer d'état);</li>
+<li><em>Inspector</em> : affiche les paramètres des états et des transitions; </li>
 </ol>
 <h3 id="ajouter-des-etats">Ajouter des états<a class="headerlink" href="#ajouter-des-etats" title="Permanent link">&para;</a></h3>
 <p>Pour ajouter un état, on clique droit dans l'arrière-plan et l'on sélectionne "&nbsp;Create State &gt; Empty&nbsp;". Ensuite, peut affecter un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code> dans le champ <em>motion</em> de l'inspecteur de l'état (qui s'active en cliquant sur l'état).</p>
@@ -3424,7 +3457,7 @@
 <li><code class="language-c# highlight"><span class="n">trigger</span></code> : expose un paramètre qui permet de simuler un événement subit. Il est dans l'état actif jusqu'à ce qu'il soit utilisé dans une transition et devient alors inactif.</li>
 </ul>
 <h3 id="gerer-les-transitions">Gérer les transitions<a class="headerlink" href="#gerer-les-transitions" title="Permanent link">&para;</a></h3>
-<p>Les transitions permettent de changer l'état (donc l'animation jouée) lorsqu'une ou plusieurs conditions sont remplies. Elles sont représentées par des flèches dans le <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code>. Pour ajouter une transition, on clique droit sur l'état initial et on sélectionne <em><strong>Make Transition</strong></em>, puis on clique sur l'état vers lequel on veut transiter. Par la suite, en cliquant sur l'état, on peut modifier ses paramètres dans l'inspecteur.</p>
+<p>Les transitions permettent de changer l'état (donc l'animation jouée) lorsqu'une ou plusieurs conditions sont remplies. Elles sont représentées par des flèches dans le <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Controller</span></code>. Pour ajouter une transition, on clique droit sur l'état initial et on sélectionne <em>Make Transition</em>, puis on clique sur l'état vers lequel on veut transiter. Par la suite, en cliquant sur l'état, on peut modifier ses paramètres dans l'inspecteur.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/parametres_transition.png"><img alt="La fenêtre de l'inspecteur d'une transition du contrôleur d'animation d'un personnage" src="../images/parametres_transition.png" /></a></p>
 <figcaption>
@@ -3432,11 +3465,11 @@
 </figcaption>
 </figure>
 <ol>
-<li><em><strong>Has Exit Time</strong></em> : Indique que la transition s'effectue automatiquement après un temps passé dans l'animation plutôt que d'utiliser des conditions pour s'exécuter.</li>
-<li><em><strong>Exit Time</strong></em> : Indique le temps auquel la transition prend fin. Si <em><strong>Fixed Duration</strong></em> est coché, alors il s'agit d'un temps absolu (seconde), dans le cas contraire, il s'agit d'un temps relatif (pourcentage de la durée totale de l'animation). </li>
-<li><em><strong>Interruption Source</strong></em> : Détermine dans quelles conditions l'animation peut être interrompue. On choisit généralement la valeur <em>Next State</em>, qui enfile l'animation du prochain état. D'<a href="https://docs.unity3d.com/6000.2/Documentation/Manual/class-Transition.html#TransitionInterruption">autres options</a> sont disponibles.</li>
+<li><em>Has Exit Time</em> : Indique que la transition s'effectue automatiquement après un temps passé dans l'animation plutôt que d'utiliser des conditions pour s'exécuter.</li>
+<li><em>Exit Time</em> : Indique le temps auquel la transition prend fin. Si <em>Fixed Duration</em> est coché, alors il s'agit d'un temps absolu (seconde), dans le cas contraire, il s'agit d'un temps relatif (pourcentage de la durée totale de l'animation). </li>
+<li><em>Interruption Source</em> : Détermine dans quelles conditions l'animation peut être interrompue. On choisit généralement la valeur <em>Next State</em>, qui enfile l'animation du prochain état. D'<a href="https://docs.unity3d.com/6000.2/Documentation/Manual/class-Transition.html#TransitionInterruption">autres options</a> sont disponibles.</li>
 <li>
-<p><em><strong>Conditions</strong></em> : les conditions permettent de définir quand la transition doit avoir lieu. On utilise les paramètres pour définir les transitions. Si plusieurs conditions sont définies pour une condition, elles doivent toutes être vérifiées pour que la transition s'active.</p>
+<p><em>Conditions</em> : les conditions permettent de définir quand la transition doit avoir lieu. On utilise les paramètres pour définir les transitions. Si plusieurs conditions sont définies pour une condition, elles doivent toutes être vérifiées pour que la transition s'active.</p>
 <p>a. Pour les <code class="language-c# highlight"><span class="kt">float</span></code> et <code class="language-c# highlight"><span class="kt">int</span></code> on compare la valeur à une valeur de référence.</p>
 <p>b. Pour les  <code class="language-c# highlight"><span class="kt">int</span></code> seulement, on peut tester l'égalité ou la différence avec une valeur.</p>
 <p>c .Pour les <code class="language-c# highlight"><span class="kt">bool</span></code>, on compare avec les valeurs <code class="language-c# highlight"><span class="k">true</span></code> et <code class="language-c# highlight"><span class="k">false</span></code>. </p>
@@ -3555,9 +3588,9 @@
 </span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="animation-clip"><code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code><a class="headerlink" href="#animation-clip" title="Permanent link">&para;</a></h2>
-<p>Un clip est lié à un <em>game object</em> ou un <em>prefab</em> particulier et définit des changements dans l'état de l'objet à chaque <em>frame</em>. On peut créer des clips directement dans Unity ou les importer en animant l'objet dans un autre éditeur (comme Blender ou Maya). La seconde approche est celle préférée pour animations complexes, mais pour les tâches simples, l'éditeur suffit. </p>
+<p>Un clip est lié à un <code>GameObject</code> ou un <code>Prefab</code> particulier et définit des changements dans l'état de l'objet à chaque <em>frame</em>. On peut créer des clips directement dans Unity ou les importer en animant l'objet dans un autre éditeur (comme Blender ou Maya). La seconde approche est celle préférée pour animations complexes, mais pour les tâches simples, l'éditeur suffit. </p>
 <h3 id="creer-un-animation-clip">Créer un <code class="language-c# highlight"><span class="n">Animation</span><span class="w"> </span><span class="n">Clip</span></code><a class="headerlink" href="#creer-un-animation-clip" title="Permanent link">&para;</a></h3>
-<p>Pour créer un <code>animation clip</code>, il faut ouvrir la fenêtre d'animation (<em><strong>Window</strong></em> &gt; <em><strong>Animation</strong></em> &gt; <em><strong>Animation</strong></em>) et sélectionner l'objet à animer. </p>
+<p>Pour créer un <code>animation clip</code>, il faut ouvrir la fenêtre d'animation (<strong>Window</strong> &gt; <strong>Animation</strong> &gt; <strong>Animation</strong>) et sélectionner l'objet à animer. </p>
 <figure>
 <p><a class="glightbox" data-type="image" href=".././images/animation.png"><img alt="Fenêtre de création d'animation clip" lazyloading="lazyloading" src=".././images/animation.png" width="700" /></a></p>
 <figcaption>
@@ -3576,7 +3609,7 @@
 </figure>
 <p>Les contrôles situés dans le haut au centre de l'interface d'animation permettent de naviguer dans les <em>keyframes</em> et d'exécuter l'animation pour voir le rendu.</p>
 <h3 id="animations-en-boucle">Animations en boucle<a class="headerlink" href="#animations-en-boucle" title="Permanent link">&para;</a></h3>
-<p>Par défaut, les animations s'exécutent en boucle. Pour changer ce comportement (faire exécuter une seule fois), il faut sélectionner l'asset du clip et décocher <em><strong>loop time</strong></em> dans l'<em>inspector</em>.</p>
+<p>Par défaut, les animations s'exécutent en boucle. Pour changer ce comportement (faire exécuter une seule fois), il faut sélectionner l'asset du clip et décocher <em>loop time</em> dans l'<em>inspector</em>.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href=".././images/animation-loop.png"><img alt="Désactiver les animations en boucle" src=".././images/animation-loop.png" width="800" /></a></p>
 <figcaption>

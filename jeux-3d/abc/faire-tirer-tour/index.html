@@ -327,6 +327,8 @@
       
         
       
+        
+      
     
     
     
@@ -1080,6 +1082,8 @@
       
         
       
+        
+      
     
     
     
@@ -1195,6 +1199,33 @@
     
   
   Package Manager
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../programmer/concepts-base-unity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Concepts de base avec Unity
 
     
   </span>
@@ -1342,7 +1373,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../programmer/raycast/" class="md-nav__link">
+      <a href="../../programmer/raycast.md" class="md-nav__link">
         
   
   
@@ -2963,7 +2994,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajouter-son.md" class="md-nav__link">
+      <a href="../ajouter-son/" class="md-nav__link">
         
   
   
@@ -2990,7 +3021,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ajuster-eclairage.md" class="md-nav__link">
+      <a href="../ajuster-eclairage/" class="md-nav__link">
         
   
   
@@ -3385,7 +3416,7 @@
 </tr>
 </tbody>
 </table>
-<p>Ici, nous prendrons la 3e stratégie, soit l'utilisation d'un <em>collider</em> pour réduire la charge des calculs. Donc sur chaque <strong>lanceur</strong> dans les tours, nous ajouterons un collider de type <code>SphereCollider</code> pour représenter le rayon de la tour. Il faudra configurer le <em>collider</em> pour qu'il soit de type <em>triggger</em>.</p>
+<p>Ici, nous prendrons la 3e stratégie, soit l'utilisation d'un <em>collider</em> pour réduire la charge des calculs. Donc sur chaque <code>lanceur</code> dans les tours, nous ajouterons un collider de type <code>SphereCollider</code> pour représenter le rayon de la tour. Il faudra configurer le <em>collider</em> pour qu'il soit de type <em>triggger</em>.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../../images\lanceur-collider.png"><img :=":" alt="Ajout du collider sur le lanceur" src="../../images\lanceur-collider.png" style="display: block; margin: 0 auto;" width="400" /></a></p>
 <figcaption>
@@ -3588,7 +3619,7 @@
 </span></code></pre></div></td></tr></table></div>
 <h2 id="instancier-un-projectile">Instancier un projectile<a class="headerlink" href="#instancier-un-projectile" title="Permanent link">&para;</a></h2>
 <p>Maintenant que l'on peut tirer sur cible, il faut coder le projectile pour qu'il s'instancie puis atteigne la cible et se détruise. Les projectiles seront à tête chercheuse, autrement il faudrait prévoir le déplacement futur des ennemis et cela demande un code plus complexe.</p>
-<p>Pour instancier un projectile, nous aurons besoin d'un prefab de projectile puis d'appeler la méthode <code>Instanciate</code> pour créer un <em>Game Object</em> qui copie le <em>prefab</em>. On ajoute aussi un script <code>Projectile</code> et une méthode <code>Initialiser</code> pour transmettre les données, car Unity n'offre aucun moyen de le faire autrement.</p>
+<p>Pour instancier un projectile, nous aurons besoin d'un prefab de projectile puis d'appeler la méthode <code>Instanciate</code> pour créer un <code>GameObject</code> qui copie le <code>prefab</code>. On ajoute aussi un script <code>Projectile</code> et une méthode <code>Initialiser</code> pour transmettre les données, car Unity n'offre aucun moyen de le faire autrement.</p>
 <div class="language-csharp highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">Méthode Update de Lanceur</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
 <span class="normal"><a href="#__codelineno-3-2">2</a></span>
 <span class="normal"><a href="#__codelineno-3-3">3</a></span>
