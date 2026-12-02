@@ -36,6 +36,29 @@
     padding-right: 10px;
 }
 
+/* Quatre colonnes pour les images et les réponses de l'exercice des caméras. */
+.camera-exercise {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.camera-exercise > div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.md-typeset .camera-exercise > div > details {
+    margin-top: auto;
+}
+
+@media screen and (max-width: 40em) {
+    .camera-exercise {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Ajout du fond de couleur pour l'en-tête */
 .md-header {
   background-color: var(--md-primary-fg-color);
