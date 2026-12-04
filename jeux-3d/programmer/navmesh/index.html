@@ -24,7 +24,7 @@
         
       
       
-      <link rel="icon" href="../../images/favicon.svg">
+      <link rel="icon" href="../../assets/images/favicon.svg">
       <meta name="generator" content="zensical-0.0.69">
     
     
@@ -112,7 +112,7 @@
   <nav class="md-header__inner md-grid" aria-label="En-tête">
     <a href="../.." title="420-5A4-VI Jeux 3D" class="md-header__button md-logo" aria-label="420-5A4-VI Jeux 3D" data-md-component="logo">
       
-  <img src="../../images/favicon.svg" alt="420-5A4-VI Jeux 3D">
+  <img src="../../assets/images/favicon.svg" alt="420-5A4-VI Jeux 3D">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
@@ -447,7 +447,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="420-5A4-VI Jeux 3D" class="md-nav__button md-logo" aria-label="420-5A4-VI Jeux 3D" data-md-component="logo">
       
-  <img src="../../images/favicon.svg" alt="420-5A4-VI Jeux 3D">
+  <img src="../../assets/images/favicon.svg" alt="420-5A4-VI Jeux 3D">
 
     </a>
     420-5A4-VI Jeux 3D
@@ -1575,10 +1575,32 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#configuration-des-zones" class="md-nav__link">
+  <a href="#modificateur-de-zone" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Configuration des zones
+        Modificateur de zone
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#volume-de-modification-de-zone" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Volume de modification de zone
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configurer-les-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Configurer les zones
       </span>
     </span>
   </a>
@@ -3374,10 +3396,10 @@
   <h1>Utiliser un NavMesh</h1>
 
 <h2 id="principe-du-navmesh">Principe du navmesh<a class="headerlink" href="#principe-du-navmesh" title="Permanent link">&para;</a></h2>
-<p>Le principe du <em>navmesh</em> est de définir une surface accessible pas ses agents. La surface est plane et composée de plusieurs polygones connectés entre eux, permettant aux agents de naviguer dans l'environnement. Les agents sont les éléments qui peuvent se déplacer sur cette surface. Contrairement à la gestion des déplacements faite jusqu'à présent, le <em>navmesh</em> demande de connaître un point de destination final et non la direction à suivre. Cela rend le <em>navmesh</em> adapté aux situations où l'on déplace des éléments de manière autonome dans un espace complexe. </p>
+<p>Le principe du <em>navmesh</em> est de définir une surface accessible par ses agents. La surface est plane et composée de plusieurs polygones connectés entre eux, permettant aux agents de naviguer dans l'environnement. Les agents sont les éléments qui peuvent se déplacer sur cette surface. Contrairement à la gestion des déplacements faite jusqu'à présent, le <em>navmesh</em> demande de connaître un point de destination final et non la direction à suivre. Cela rend le <em>navmesh</em> adapté aux situations où l'on déplace des éléments de manière autonome dans un espace complexe. </p>
 <p>Par exemple, un personnage contrôlé par l'IA peut utiliser le <em>navmesh</em> pour se déplacer de manière autonome dans un niveau de jeu. De même, un personnage joueur peut être sur un <em>navmesh</em> si on clique sur le point de la destination et qu'il trouve le chemin pour s'y rendre. Pour un personnage à la première personne (contrôlé avec WASD), le <em>navmesh</em> n'est pas adapté.</p>
 <h2 id="configuration-des-agents">Configuration des agents<a class="headerlink" href="#configuration-des-agents" title="Permanent link">&para;</a></h2>
-<p>Un agent est un game object auquel on applique le composant <code>NavMeshAgent</code>. Le game object sera dirigé et positionné par cet agent.</p>
+<p>Un agent est un <code>Game Object</code> auquel on applique le composant <code>NavMeshAgent</code>. Le <code>Game Object</code> sera dirigé et positionné par cet agent.</p>
 <figure>
 <p><a class="glightbox" data-type="image" href="../images/nav-mesh-agent.png"><img alt="Configuration d'un agent" src="../images/nav-mesh-agent.png" width="600" /></a></p>
 <figcaption>
@@ -3389,7 +3411,7 @@
 <li>Le type d'agent qui détermine la forme et la façon dont il parcourt le <em>navmesh</em>. Le <em>base offset</em> permet de corriger la hauteur pour une instance particulière de l'agent.</li>
 <li>Le groupe <em>Steering</em> possède les paramètres pour gérer la façon dont le déplacement se fait (vitesse, accélération) et le comportement quand l'agent approche de la destination, à savoir, s'il s'arrête seul et à quelle distance il le fait.</li>
 <li>Le groupe <em>Obstacle Avoidance</em> détermine la précision de calcul pour les obstacles dynamiques. Plus les paramètres sont précis, moins le risque de collision est grand, mais plus le système consomme de ressources de calcul.</li>
-<li>Le groupe <em>Path finding</em> permet de configurer si l'agent peut changer de <em>navmesh</em> ou s'il y a certaines zones qui lui sont inaccessibles. Ce denier paramètre est davantage exploré dans la configuration de la surface.</li>
+<li>Le groupe <em>Path finding</em> permet de configurer si l'agent peut changer de <em>navmesh</em> ou s'il y a certaines zones qui lui sont inaccessibles. Ce dernier paramètre est davantage exploré dans la configuration de la surface.</li>
 </ol>
 <h3 id="configuration-dun-type-dagent">Configuration d'un type d'agent<a class="headerlink" href="#configuration-dun-type-dagent" title="Permanent link">&para;</a></h3>
 <p>Un type d'agent est une famille d'objet qui se déplace de la même façon, par exemple un humanoïde. Même si certains personnages sont plus grands ou plus petits, ils utiliseront tous le même agent comme ces différences de grandeur ont peu d'impact sur le jeu. </p>
@@ -3401,7 +3423,7 @@
 </figure>
 <ol>
 <li>Sélecteur entre la configuration des agents et des surfaces (voir Configuration des zones).</li>
-<li>Définition des types d'agents. On peut changer l'agent configurer, ajouter des types ou retirer des types</li>
+<li>Définition des types d'agents. On peut changer l'agent configuré, ajouter des types ou retirer des types.</li>
 <li>Caractéristiques de l'agent</li>
 <li>Paramètre que l'agent utilise pour changer de surface</li>
 </ol>
@@ -3414,11 +3436,11 @@
 </figcaption>
 </figure>
 <ol>
-<li><strong>Agent Type</strong> : Le type d'agent pour lequel la surface est générée</li>
-<li><strong>Default Area</strong> : Le type de surface par défaut pour le déplacement</li>
-<li><strong>Generate Link</strong> : Est-ce que les liens vers d'autres surfaces doivent être générés</li>
-<li><strong>Use Geometry</strong> : Détermine la façon dont la surface est déterminée. La valeur <strong>Render Meshes</strong> utilise l'information des <em>mesh</em>, indépendamment de leur contribution à la physique du jeu. <strong>Physics Collider</strong> utilise seulement les boîtes à collision physique des objets pour déterminer ce qui est une surface. Un <em>mesh</em> sans <em>collider</em> est ignoré.</li>
-<li><strong>Object collection</strong> : Détermine quels objets sont inclus dans cette surface, soit selon la disposition de la scène (hiérarchie) ou le <em>layer</em>.</li>
+<li><em>Agent Type</em> : Le type d'agent pour lequel la surface est générée</li>
+<li><em>Default Area</em> : le type de surface par défaut pour le déplacement</li>
+<li><em>Generate Link</em> : est-ce que les liens vers d'autres surfaces doivent être générés</li>
+<li><em>Use Geometry</em> : détermine la façon dont la surface est déterminée. La valeur <strong>Render Meshes</strong> utilise l'information des <em>mesh</em>, indépendamment de leur contribution à la physique du jeu. <strong>Physics Collider</strong> utilise seulement les boîtes à collision physique des objets pour déterminer ce qui est une surface. Un <em>mesh</em> sans <em>collider</em> est ignoré.
+5.*<em>Object collection</em> : détermine quels objets sont inclus dans cette surface, soit selon la disposition de la scène (hiérarchie) ou le <em>layer</em>.</li>
 </ol>
 <p>Une fois la surface configurée, il faut appuyer sur <strong>Bake</strong> pour générer la surface. On peut faire cette opération dans le code, mais il est long de modifier une surface, donc on évite généralement de le faire pendant l'exécution du jeu.</p>
 <h2 id="gestion-dun-agent">Gestion d'un agent<a class="headerlink" href="#gestion-dun-agent" title="Permanent link">&para;</a></h2>
@@ -3446,9 +3468,73 @@
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="n">agent</span><span class="p">.</span><span class="n">remainingDistance</span><span class="w"> </span><span class="c1">// float</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="obstacles-dynamiques">Obstacles dynamiques<a class="headerlink" href="#obstacles-dynamiques" title="Permanent link">&para;</a></h2>
+<p>Les obstacles dynamiques sont des obstacles qui bougent durant l'exécution du jeu et sont évités par les agents. Habituellement, un agent va s'approcher de l'obstacle et l'éviter au dernier moment. Il n'y a pas de prédiction du mouvement qui est faite et l'agent ne regarde que l'impact sur le chemin. C'est-à-dire que l'obstacle peut venir le frapper de côté ou par en arrière.</p>
+<p>Pour ajouter un obstacle dynamique, il faut utiliser le composant <code>NavMeshObstacle</code>. Ce composant ne gère pas le mouvement, il ne fait qu'indiquer un obstacle.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href="../images/nav-mesh-obstacle.png"><img alt="Configuration d'un NavMeshObstacle" src="../images/nav-mesh-obstacle.png" width="400" /></a></p>
+<figcaption>
+<p>La configuration du composant <code>NavMeshObstacle</code>.</p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Shape</em> : la forme de l'obstacle. Les taille (<em>size</em>) et échelle (<em>scale</em>) sont relatives au <code>Game Object</code> associé. Donc, une taille de 1 couvre l'ensemble du <code>Game Object</code>.</li>
+<li><em>Carve</em> : indique si le <code>NavMeshSurface</code> doit être recalculé pour exclure l'obstacle dynamique. Cette option permet de sauver des ressources si un obstacle dynamique cesse de se déplacer, car c'est plus rapide de calculer un chemin sur un <code>NavMeshSurface</code> que de calculer l'évitement de l'obstacle. Elle devrait être utilisée que lorsque c'est absolument nécessaire. Les paramètres <em>Move Threshold</em> et <em>Time To Stationnary</em> permettent de définir quand l'obstacle est suffisamment immobile pour effectuer ou non un redécoupage du <code>NavMeshSurface</code></li>
+<li><em>Carve Only Stationnary</em> : indique si le découpage doit avoir lieu aussi quand l'objet est en mouvement. C'est très coûteux en ressources de recalculer un <code>NavMeshSurface</code>, il faut donc limiter l'usage aux cas essentiels. Normalement, cette case devrait être cochée.</li>
+</ol>
 <h2 id="changer-laccessibilite-dune-zone">Changer l'accessibilité d'une zone<a class="headerlink" href="#changer-laccessibilite-dune-zone" title="Permanent link">&para;</a></h2>
-<h3 id="configuration-des-zones">Configuration des zones<a class="headerlink" href="#configuration-des-zones" title="Permanent link">&para;</a></h3>
+<p>Par défaut, chaque zone est sur le type de zone (<em>area type</em>) <em>walkable</em>. Cette surface a un coût de 1, signifiant qu’avancer de 1m par exemple, a un coût de 1 en difficulté de déplacement. Certaines zones peuvent être plus difficiles ou faciles à se déplacer. Par exemple, un personnage traverse un marais, ce qui le ralentit. On dit que d'avancer dans un marais est deux fois plus difficile, par exemple, on affecte donc un coût de 2 en difficulté de déplacement. Il s'agit d'une échelle relative entre les différentes surfaces. </p>
+<p>Dans cet exemple, si un agent doit traverser 1 m de marais (coût 2) ou contourner le marais avec un trajet 1.75m (coût de 1.75), alors il fera le tour de cette zone. Toutefois, si le trajet de contournement est de 2.5 m (coût de 2.5), alors il traverse le marais. Il faut noter que le coût n'a pas d'impact sur la vitesse de déplacement de l'agent. </p>
+<p>Deux façons existent pour modifier les zones : appliquer un modificateur sur un <code>Game Object</code> ou définir un volume où cet effet se produit.</p>
+<h3 id="modificateur-de-zone">Modificateur de zone<a class="headerlink" href="#modificateur-de-zone" title="Permanent link">&para;</a></h3>
+<p>On peut appliquer le modificateur sur un <code>Game Object</code> avec le composant <code>Nav Mesh Modifier</code>.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href="../images/nav-mesh-modifier.png"><img alt="Configuration d'un NavMeshModifier" src="../images/nav-mesh-modifier.png" width="400" /></a></p>
+<figcaption>
+<p>La configuration du composant <code>NavMeshModifier</code>.</p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Mode</em> : indique si on ajoute et modifie des objets présents sur le <code>NavMesh</code> ou on les retire. L'option de retrait est utile pour exclure certains éléments de la hiérarchie de la génération du <code>NavMeshSurface</code>. </li>
+<li><em>Affecter Agent</em> : indique à quels agents cette modification s'applique.</li>
+<li><em>Apply To Children</em> : est-ce que le modificateur est aussi appliqué aux objets enfants.</li>
+<li><em>Override Area</em> : est-ce que la zone doit être modifiée pour ces objets, si oui, quelle zone (<em>Area Type</em>) doit être utilisée pour ces objets.</li>
+<li><em>Override Generate Link</em> : est-ce que les <a href="#sauts-et-liens-entre-les-surfaces">liens entre les surfaces</a> sont affectés par ce modificateur.</li>
+</ol>
+<h3 id="volume-de-modification-de-zone">Volume de modification de zone<a class="headerlink" href="#volume-de-modification-de-zone" title="Permanent link">&para;</a></h3>
+<p>Lorsqu'on souhaite modifier une zone plutôt qu'un objet spécifique, on peut utiliser le <code>NavMeshModifierVolume</code>. Ce volume est toujours une boîte qui permet de changer la zone (<em>area</em>) pour certains types d'agent. Le fonctionnement de ses composants est similaire à ceux présentés ci-dessus.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href="../images/nav-mesh-modifier-volume.png"><img alt="Configuration d'un NavMeshModifierVolume" src="../images/nav-mesh-modifier-volume.png" width="400" /></a></p>
+<figcaption>
+<p>La configuration du composant <code>NavMeshModifierVolume</code>.</p>
+</figcaption>
+</figure>
+<h3 id="configurer-les-zones">Configurer les zones<a class="headerlink" href="#configurer-les-zones" title="Permanent link">&para;</a></h3>
+<p>Pour configurer les zones, il faut accéder au menu des zones (<strong>Window &gt; AI &gt; Navigation</strong>) ou utiliser l'option dans le bas d'un menu de sélection de zone (<strong>Open Areas Setting</strong>). Ensuite, il suffit d'entrer le nom de la zone et le coût à la traverser. On peut définir jusqu'à 29 zones personnalisées.</p>
+<p>3 zones sont créés par défaut, <em>Walkable</em> qui est la zone par défaut, <em>Not Walkable</em> qui est une zone spéciale que les agents ne peuvent pas traverser et <em>Jump</em> est une zone pour les <a href="#sauts-et-liens-entre-les-surfaces">sauts et liens entre les surfaces</a>. Les coûts de <em>Walkable</em> et <em>Jump</em> sont modifiables.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href="../images/nav-mesh-area-type.png"><img alt="Configuration des zones d'un Nav Mesh" src="../images/nav-mesh-area-type.png" width="300" /></a></p>
+<figcaption>
+<p>La configuration des zones d'un <code>Nav Mesh</code>.</p>
+</figcaption>
+</figure>
 <h2 id="sauts-et-liens-entre-les-surfaces">Sauts et liens entre les surfaces<a class="headerlink" href="#sauts-et-liens-entre-les-surfaces" title="Permanent link">&para;</a></h2>
+<p>Un jeu peut définir plusieurs surfaces, lesquelles ne sont pas nécessairement connectées. Le composant <code>Nav Mesh Link</code> permet de lier des surfaces selon certaines règles. Il permet aussi de faire des sauts à certains endroits sur une même surface.</p>
+<figure>
+<p><a class="glightbox" data-type="image" href="../images/nav-mesh-link.png"><img alt="Configuration d'un NavMeshLink" src="../images/nav-mesh-link.png" width="400" /></a></p>
+<figcaption>
+<p>La configuration d'un <code>NavMeshLink</code>.</p>
+</figcaption>
+</figure>
+<ol>
+<li><em>Agent Type</em> : le type d'agent qui peut parcourir ce lien</li>
+<li><em>Area Type</em> : le type de surface pour parcourir le lien. Par défaut <em>Jump</em>.</li>
+<li><em>Cost Override</em> : applique un coût différent que celui définit par la surface pour ce lien spécifique.</li>
+<li><em>Positions</em> : définit les extrémités du lien. On peut utiliser des <code>Game Objects</code> pour que leur <code>transform</code> marque les extrémités du lien ou des définir les coordonnées des points des extrémités.</li>
+<li><em>Auto Update Positions</em> : recalcule le lien si les <code>Game Objects</code> qui marquent l'extrémité se déplacent.</li>
+<li><em>Bidirectional</em> : indique que le lien peut être utilisé dans les deux directions.</li>
+<li><em>Width</em> : détermine la largeur du lien. On peut voir le lien comme une ligne entre deux points, utiliser <em>width</em> permet de faire un rectangle accessible entre les deux points.</li>
+<li><em>Activated</em> : indique si lien peut être utilisé ou non. C'est plus rapide et sécuritaire que de désactiver le <code>Game Object</code> qui contient le lien.  </li>
+</ol>
 
 
 

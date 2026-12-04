@@ -24,7 +24,7 @@
         
       
       
-      <link rel="icon" href="../../images/favicon.svg">
+      <link rel="icon" href="../../assets/images/favicon.svg">
       <meta name="generator" content="zensical-0.0.69">
     
     
@@ -112,7 +112,7 @@
   <nav class="md-header__inner md-grid" aria-label="En-tête">
     <a href="../.." title="420-5A4-VI Jeux 3D" class="md-header__button md-logo" aria-label="420-5A4-VI Jeux 3D" data-md-component="logo">
       
-  <img src="../../images/favicon.svg" alt="420-5A4-VI Jeux 3D">
+  <img src="../../assets/images/favicon.svg" alt="420-5A4-VI Jeux 3D">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
@@ -447,7 +447,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="420-5A4-VI Jeux 3D" class="md-nav__button md-logo" aria-label="420-5A4-VI Jeux 3D" data-md-component="logo">
       
-  <img src="../../images/favicon.svg" alt="420-5A4-VI Jeux 3D">
+  <img src="../../assets/images/favicon.svg" alt="420-5A4-VI Jeux 3D">
 
     </a>
     420-5A4-VI Jeux 3D
@@ -3367,7 +3367,7 @@
 <p>Il faut d'abord <a href="../../programmer/package-manager/">installer le package</a> Cinemachine. Ce package permet de gérer plus facilement les mouvements de caméra en offrant plusieurs composants dédiés. <strong>Cinemachine ne remplace pas la caméra de Unity.</strong> Le principe est que l'on attache le composant <code>Cinemachine Brain</code> à la caméra, puis on crée une caméra Cinemachine qui sera l'objet que l'on va configurer. Le <em>brain</em>, va ensuite traiter cette information pour positionner correctement l'objet caméra dans le jeu.</p>
 <p>Dans le cas du projet ABC, on va utiliser une caméra libre, donc on va avoir un objet (<em>tracking target</em>) qui représentera la cible de la caméra. En déplaçant cet objet dans le jeu, on va pouvoir forcer Cinemachine à suivre cet objet et ainsi avoir un mouvement de caméra. Donc, il faut créer deux <em>GameObjects</em>, un pour la caméra virtuelle, un pour la cible.</p>
 <figure>
-<p><a class="glightbox" data-type="image" href="../../images/cameras-base.png"><img :=":" alt="Structure des objet de la caméra" src="../../images/cameras-base.png" style="display: block; margin: 0 auto;" width="300" /></a></p>
+<p><a class="glightbox" data-type="image" href="../../images/cameras-base.png"><img alt="Structure des objet de la caméra" src="../../images/cameras-base.png" style="display: block; margin: 0 auto;" width="300" /></a></p>
 <figcaption>
 <p>Structure des objet de la caméra</p>
 </figcaption>
@@ -3380,7 +3380,7 @@
 </ul>
 <h3 id="configure-le-cinemachine-camera">Configure le <code>Cinemachine Camera</code><a class="headerlink" href="#configure-le-cinemachine-camera" title="Permanent link">&para;</a></h3>
 <figure>
-<p><a class="glightbox" data-type="image" href="../../images/config-cinemachine-camera.png"><img :=":" alt="Configuration de la caméra virtuelle" src="../../images/config-cinemachine-camera.png" style="display: block; margin: 0 auto;" width="500" /></a></p>
+<p><a class="glightbox" data-type="image" href="../../images/config-cinemachine-camera.png"><img alt="Configuration de la caméra virtuelle" src="../../images/config-cinemachine-camera.png" style="display: block; margin: 0 auto;" width="500" /></a></p>
 <figcaption>
 <p>Configuration de la caméra virtuelle</p>
 </figcaption>
@@ -3391,7 +3391,7 @@
 </ol>
 <h3 id="configurer-le-cinemachine-position-composer-et-le-cinemachine-rotation-composer">Configurer le <code>Cinemachine Position Composer</code> et le <code>Cinemachine Rotation Composer</code><a class="headerlink" href="#configurer-le-cinemachine-position-composer-et-le-cinemachine-rotation-composer" title="Permanent link">&para;</a></h3>
 <figure>
-<p><a class="glightbox" data-type="image" href="../../images/config-cinemachine-tracking.png"><img :=":" alt="Configuration des composer de la caméra" src="../../images/config-cinemachine-tracking.png" style="display: block; margin: 0 auto;" width="500" /></a></p>
+<p><a class="glightbox" data-type="image" href="../../images/config-cinemachine-tracking.png"><img alt="Configuration des composer de la caméra" src="../../images/config-cinemachine-tracking.png" style="display: block; margin: 0 auto;" width="500" /></a></p>
 <figcaption>
 <p>Configuration des <em>composer</em> de la caméra</p>
 </figcaption>
@@ -3404,7 +3404,7 @@
 <h2 id="deplacer-la-cible">Déplacer la cible<a class="headerlink" href="#deplacer-la-cible" title="Permanent link">&para;</a></h2>
 <p>Maintenant que la caméra est configurée pour suivre la cible, il faut ajouter un script pour déplacer cette cible. Pour ce faire, on crée un nouveau script de type <code>MonoBehaviour</code> appelé <code>CibleCamera</code>. Avant de commencer à coder le script, on doit configurer le <a href="../../programmer/input-system/"><code>InputSystem</code></a> avec les actions suivantes :</p>
 <figure>
-<p><a class="glightbox" data-type="image" href="../../images/input-action-1.png"><img :=":" alt="Configuration des actions" src="../../images/input-action-1.png" style="display: block; margin: 0 auto;" width="800" /></a></p>
+<p><a class="glightbox" data-type="image" href="../../images/input-action-1.png"><img alt="Configuration des actions" src="../../images/input-action-1.png" style="display: block; margin: 0 auto;" width="800" /></a></p>
 <figcaption>
 <p>Configuration des <code>Actions</code></p>
 </figcaption>
@@ -3603,7 +3603,7 @@
 <p>Pour éviter que la caméra ne quitte la zone de jeu, il faut appliquer une méthode de confinement de celle-ci. Avec des valeurs comme des rotations, c'est facile de limiter les valeurs qu'elles peuvent prendre, mais cela est plus complexe en 2D. La technique retenue est de mettre une boîte de collision (<code>BoxCollider</code>) autour du monde. Cette boîte va garder la cible à l'intérieur en provoquant des collisions si la cible essaie de sortir. Plutôt que d'utiliser des collisions physiques, on va plutôt utiliser les limites (<em>bounds</em>) de cette boîte. Toutefois, pour éviter les problèmes avec les autres composants, il est important de configurer ce <code>BoxCollider</code> adéquatement.</p>
 <p>Dans la structure du projet, l'objet qui contient le <code>BoxCollider</code> est <code>GameObject</code> vide enfant du <code>prefab</code> de la carte.</p>
 <figure>
-<p><a class="glightbox" data-type="image" href="../../images/volume-monde.png"><img :=":" alt="Configuration du volume du monde" src="../../images/volume-monde.png" style="display: block; margin: 0 auto;" width="400" /></a></p>
+<p><a class="glightbox" data-type="image" href="../../images/volume-monde.png"><img alt="Configuration du volume du monde" src="../../images/volume-monde.png" style="display: block; margin: 0 auto;" width="400" /></a></p>
 <figcaption>
 <p>Configuration du volume du monde</p>
 </figcaption>
@@ -3659,7 +3659,7 @@
 <li>Zoom : provoquer un déplacement le long de la ligne qui relie la cible à la caméra. Pour s'approcher, on va réduire le <em>offset tracking</em> le long de cette ligne, pour s'éloigner on augmente la distance. La molette de la souris fonctionne par incrément, l'effet de <em>damping</em> va donner un mouvement continu. Il est aussi possible de changer la distance de la caméra, mais l'effet est très saccadé et souvent insatisfaisant.</li>
 </ul>
 <figure>
-<p><a class="glightbox" data-type="image" href="../../images/cible-camera.png"><img :=":" alt="Configuration complète de la CibleCamera" src="../../images/cible-camera.png" style="display: block; margin: 0 auto;" width="400" /></a></p>
+<p><a class="glightbox" data-type="image" href="../../images/cible-camera.png"><img alt="Configuration complète de la CibleCamera" src="../../images/cible-camera.png" style="display: block; margin: 0 auto;" width="400" /></a></p>
 <figcaption>
 <p>Configuration complète de la <code>CibleCamera</code></p>
 </figcaption>
